@@ -67,7 +67,7 @@ You should make clear:
 In case of private repos, please add the following note to the top of the README:
 > 🛈 This repository contains Kentico's internal code that is of no use to the general public. Please explore our [other repositories](https://github.com/Kentico).
 
-- Set up an issue tracker. Most likely, you'll use GitHub issues. Take your time to set up labels and milestones.
+Set up an issue tracker. Most likely, you'll use GitHub issues. Take your time to set up labels and milestones.
 
 # Badges
 Use badges to make it easy to find basic information about the status of the project (you can generate custom badges via https://shields.io/).
@@ -84,15 +84,17 @@ Example:
 `![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-net/wiki/Home?pixel)`
 
 # Tests
-Optional, but highly recommended.
+- _❔ Optional, but highly recommended._
 
-- Include at least a basic set of (unit) tests.
+Include at least a basic set of (unit) tests.
 
 # Review
-- Ask your colleagues to do a code review, basic testing and proofreading before you publish any project.
+- Ask your colleagues to do a code review, basic testing and proofreading before you publish any project. The [community team](mailto:developerscommunity@kentico.com) may also help.
 
 # Continuous Integration
-Optional, but highly recommended. It makes easy for the contributors to know whether their code works as expected.
+- _❔ Optional, but highly recommended._
+
+Setting up CI, makes it easy for contributors to know whether their code works as expected.
 
 - Set up a build agent (AppVeyor, Travis, etc.)
   - Make it run tests
@@ -102,7 +104,7 @@ Optional, but highly recommended. It makes easy for the contributors to know whe
 # Protect the master branch
 ![Status checks](https://i.imgur.com/pcb3IF7.png)
 
-# Add collaborating Teams
+# Add collaborating teams
 - _🔒 Required for private repositories too_
 ![Collaborators](https://i.imgur.com/7SiKjTD.png)
 In most cases, it'll be the team maintaining the repository.
