@@ -60,9 +60,9 @@ Decide which features you turn on or off. This will help set expectations.
 
 You should make clear:
 - what kind of support users can expect (README)
--- GH issues vs. StackOverflow, etc.
+  - GH issues vs. StackOverflow, etc.
 - how to submit bugs (README + Issue/PR templates)
-- what the future of the project is and whether it's actively developed (set up a [project/backlog](https://github.com/Kentico/delivery-sdk-net/projects) or [archive](https://help.github.com/articles/archiving-a-github-repository/) a repo that's no longer being developed
+- what the future of the project is and whether it's actively developed (set up a [project/backlog](https://github.com/Kentico/delivery-sdk-net/projects) or [archive](https://help.github.com/articles/archiving-a-github-repository/) a repo that's no longer being developed)
 
 In case of private repos, please add the following note to the top of the README:
 - `🛈 This repository contains Kentico's internal code that is of no use to the general public. Please explore our [other repositories](https://github.com/Kentico).`
