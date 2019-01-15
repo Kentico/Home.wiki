@@ -65,9 +65,9 @@ You should make clear:
 - what the future of the project is and whether it's actively developed (set up a [project/backlog](https://github.com/Kentico/delivery-sdk-net/projects) or [archive](https://help.github.com/articles/archiving-a-github-repository/) a repo that's no longer being developed)
 
 In case of private repos, please add the following note to the top of the README:
-- `🛈 This repository contains Kentico's internal code that is of no use to the general public. Please explore our [other repositories](https://github.com/Kentico).`
+> 🛈 This repository contains Kentico's internal code that is of no use to the general public. Please explore our [other repositories](https://github.com/Kentico).
 
-Setup an issue tracker. Most likely, you'll use be GitHub issues. Take your time to set up labels and milestones.
+- Set up an issue tracker. Most likely, you'll use GitHub issues. Take your time to set up labels and milestones.
 
 # Badges
 Use badges to make it easy to find basic information about the status of the project (you can generate custom badges via https://shields.io/).
