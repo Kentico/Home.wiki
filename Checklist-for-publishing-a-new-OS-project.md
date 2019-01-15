@@ -35,13 +35,13 @@ README should contain:
 More complex topics and examples can be covered in separate articles in GitHub Wiki (or an external system such as ReadTheDocs).
 
 ## Contributing	
-It should be clear:
+From the README or CONTRIBUTING files, it should be clear:
 
 - how to set up the project in order to contribute
   - this may include creating a PowerShell or other (e.g. build) script to make it easy for the contributors
 - what kind of contributions are accepted and welcome
 - what's the definition of done (use PR templates)
-- how to communicate with the maintainer (communication channels)
+- which communication channels should be used to get in touch with the maintainer
 
 ## License
 Use the MIT license. If you want to use a different license, please contact the [community team](mailto:developerscommunity@kentico.com).
