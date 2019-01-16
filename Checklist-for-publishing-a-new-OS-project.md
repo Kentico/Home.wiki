@@ -1,5 +1,17 @@
 Before you publish any repository under the Kentico organization on GitHub, please go through this checklist and make sure the repository is up to Kentico's standards.
 
+* [Dedicate a maintianer](#dedicate-a-maintainer)🔒
+* [Fulfil Community profile](#community-profile)🔒
+* [Set up GitHub features](#github-features)🔒
+* [Set Expections](#expectations)🔒
+* [Add badges](#badges)
+* [Add Google Analytics](#google-analytics)
+* [Add automatic tests](#tests)❔
+* [Set up Continuous Integration](#continuous-integration)❔
+* [Protect Master Branch](#protect-the-master-branch)
+* [Add collaborating teams](#add-collaborating-teams)🔒
+* [Define release process](#releases)
+
 # Dedicate a maintainer
 - _🔒 Required for private repositories too_
 
