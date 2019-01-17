@@ -59,7 +59,7 @@ From the README or CONTRIBUTING files, it should be clear:
 Use the MIT license. If you want to use a different license, please contact the [community team](mailto:developerscommunity@kentico.com).
 
 ## Issue & pull request templates & Code of Conduct
-Use https://github.com/Kentico/oss-automation to automate creation of the templates.
+Use [https://github.com/Kentico/oss-automation](https://github.com/Kentico/oss-automation) to automate creation of the templates.
 
 # GitHub features
 - _🔒 Required for private repositories too_
