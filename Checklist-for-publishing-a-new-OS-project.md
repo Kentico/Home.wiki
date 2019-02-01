@@ -22,6 +22,8 @@ It's essential to decide who's going to be responsible for the repository. Every
 - take care of CI
 - release new versions, etc.
 
+Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file. See an [example](https://github.com/Kentico/KInspector/blob/master/.github/CODEOWNERS).
+
 # [Community profile](https://help.github.com/articles/about-community-profiles-for-public-repositories/)
 - should be "all green"
 - please note that it's available only for public repos
