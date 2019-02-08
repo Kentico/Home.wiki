@@ -18,7 +18,7 @@ The SDK must support the following Delivery API endpoints:
 
 Method | Endpoint
 ---------|----------
-GET | Retrieve a list content items <br/> `https://deliver.kenticocloud.com/{project_id}/items`
+GET | Retrieve a list of content items <br/> `https://deliver.kenticocloud.com/{project_id}/items`
 GET | Retrieve a content item <br/> `https://deliver.kenticocloud.com/{project_id}/items/{item_codename}`
 GET | Retrieve a list of content types <br/> `https://deliver.kenticocloud.com/{project_id}/types`
 GET | Retrieve a content type <br/> `https://deliver.kenticocloud.com/{project_id}/types/{type_codename}`
@@ -39,15 +39,15 @@ Rendering Rich text elements | Support for rendering content (in other words, tr
 Resolving links | Support for resolving hypertext links to other content items within the built-in Rich text elements.
 Retrieving linked items | Support for retrieving content items and components that are used within other content items.
 
-### Dynamic vs. strongly typed models
+### Dynamic vs. static typing
 
-We recommend that you use strong typing for the SDK, if supported by a given stack. Note that the community can implement untyped support later, if needed. In such case, the untyped methods should return raw data from the Delivery API and should not modify the content in any way.
+We recommend that you use statically typed models for the SDK, if supported by a given stack. Otherwise, use dynamically typed models if your stack supports only those.
 
 For information about content elements and their data types, see [Content element data types](#content-element-data-types) below.
 
 ## Ensuring backward compatibility
 
-The Delivery API evolves in a way that is backward compatible. This means that, as long as applications follow a few rules, changes in the Delivery API won't break them.
+The Delivery API evolves in a way that is backward compatible. This means that, as long as SDKs and client applications follow a few rules, changes in the Delivery API won't break them.
 
 The following changes to the Delivery API are **NOT** considered breaking changes and you should cope with them in your SDK.
 
@@ -97,11 +97,11 @@ Content element | Data type | Limitation
 --- | --- | ---
 Text | string | Hard limit of 100,000 characters.
 Rich text | string | Hard limit of 100,000 characters. **Note**: The limit includes HTML markup and whitespace characters.
-Multiple choice | string | Can contain up to 250 predefined options.
-Number | decimal number | Numbers have the following format: "##########.##########" – 10 numbers before and after the decimal separator.
-Date & time | string | Valid format: YYYY-MM-DDTHH:MM:SSZ. [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601) formatted string.
-Asset | binary | No limitation.
-Modular content | string | No limitation.
+Multiple choice | array of strings (selected options) | Can contain up to 250 predefined options.
+Number | decimal | Numbers have the following format: "##########.##########" – 10 numbers before and after the decimal separator.
+Date & time | string | [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601) formatted string in the following format: YYYY-MM-DDTHH:MM:SSZ.
+Asset | asset reference | The maximum asset size is 2 GB.
+Modular content | array of strings (codenames of selected content items) | No limitation.
 URL slug | string | Hard limit of 100,000 characters.
 Custom element | string | Hard limit of 100,000 characters. **Note**: Custom elements behave as simple text-based elements.
 
@@ -109,9 +109,9 @@ You can find [example JSON values for each of the content elements](https://deve
 
 ### Empty response vs. 404 error
 
-The Delivery API differentiates between a correct query, which doesn't bring any results and gives a 200 OK response, and a wrong query, which causes a 404 Not found response.
+The Delivery API differentiates between a query that doesn't bring any results (and gives a 200 OK response) and a query that gives a 404 Not found response.
 
-For example, you can get an empty response when querying [endpoints](#required-endpoints) for `/items`, `/types`, or `/taxonomies` if no content matches your query. An example of a wrong query would be requesting a specific content item (using `/items/{item_codename}`) that doesn't exist.
+For example, when you request a single item by codename and the item doesn't exist, the Delivery API responds with a 404 Not found. On the other hand, if you request items (with optional filter) and no item (or items matching the filtering criteria) exists, the Delivery API responds with 200 OK and returns an empty array of items. This applies to endpoints such as `/items`, `/types`, and `/taxonomies`.
 
 ### Errors
 
@@ -128,14 +128,6 @@ The Delivery API returns errors in the JSON format. Every error message has the 
 
 The `message` property in the error message provides a clear specification of what went wrong when making the request.
 
-Here are some examples of the general errors:
-
-* `0`: "Unknown internal server error. Please contact our support."
-* `1`: "No HTTP resource was found that matches the request. Please read API documentation at https://developer.kenticocloud.com."
-* `2`: null
-* `3`: "Missing or invalid access token. Please include the valid access token value in the Authorization header field as an HTTP bearer authorization scheme."
-* `4`: "Access token does not provide the permissions required for the project."
-
 ## Sending HTTP headers
 
 ### Analytics
@@ -146,17 +138,17 @@ This way we can identify the requests coming from your SDK and later provide you
 
 ### Requesting latest content
 
-By default, the Delivery API serves old content (if cached by the Fastly CDN) while it's fetching the new content to minimize wait time. In some cases, such as [reacting to webhook notifications](https://developer.kenticocloud.com/docs/webhooks), you might want to explicitly request the latest content from Kentico Cloud.
+By default, the Delivery API might serve stale content (if cached by the Fastly CDN) for performance reasons. In some cases, such as when [reacting to webhook notifications](https://developer.kenticocloud.com/docs/webhooks), you might want to request the latest content from your Kentico Cloud project.
 
-To do this within your SDK, include the `X-KC-Wait-For-Loading-New-Content` header and set it to `true` when sending requests to the API.
+To do this within your SDK, include a `X-KC-Wait-For-Loading-New-Content` header and set it to `true` when sending requests to the API.
 
-Including the header will cause the Delivery API to wait while fetching new content.
+Including the header will cause the Delivery API to explicitly fetch new content from the specified Kentico Cloud project.
 
 ## Delivery API limits
 
 ### Rate limitation
 
-There is no rate limitation for the Delivery API. This means that we don't specify any maximum number of requests you can make to the API within a specific time window.
+There is currently no rate limitation for the Delivery API. However, we're going to introduce rate limitation for the API in the first half of 2019 and your SDK should be ready for it. Once the rate limitation is added, the Delivery API might respond with 429 Too many requests and include a `X-KC-Retry-After-Ms` header in the response.
 
 ### URL length
 
