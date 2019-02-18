@@ -22,4 +22,4 @@ based on whether they work for Kentico or not.
 
 Additionally, they can be assigned to one or more *Maintainers roles.
 
-⚠️ It's strictly forbidden to add users directly to repos. Only teams (roles) can be assigned to repos. This will allow us to manage RBAC.
+⚠️ It's strictly forbidden to add users directly to repos. Only teams (roles) can be assigned to repos. This will allow us to manage [RBAC](https://en.wikipedia.org/wiki/Role-based_access_control).
