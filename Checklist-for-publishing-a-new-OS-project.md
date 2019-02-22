@@ -84,18 +84,18 @@ In case of private repos, please add the following note to the top of the README
 Set up an issue tracker. Most likely, you'll use GitHub issues. Take your time to set up labels and milestones.
 
 # Badges
-Use badges to make it easy to find basic information about the status of the project (you can generate custom badges via https://shields.io/).
+Use badges to make it easy to find basic information about the status of the project.
 
-![Badges](https://i.imgur.com/oLGSEnn.png)
+Pro tip: generate custom badges via https://shields.io/ ![Custom Badge](https://img.shields.io/badge/hellow-world-yellowgreen.svg?style=popout&logo=github)
 
-Example:
+Examples:
 * Continuous Integration
-    * [Travis CI](https://docs.travis-ci.com/user/status-images/)
-    * [App Veyor](https://www.appveyor.com/docs/status-badges/)
+    * [Travis CI](https://docs.travis-ci.com/user/status-images/) ![Travis](https://travis-ci.org/travis-ci/travis-web.svg?branch=master)
+    * [App Veyor](https://www.appveyor.com/docs/status-badges/) ![AppVeyor](https://ci.appveyor.com/api/projects/status/32r7s2skrgm9ubva?svg=true)
 * Test coverage
-    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges)
+    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges) ![Code Climate Coverage](https://api.codeclimate.com/v1/badges/a99a88d28ad37a79dbf6/test_coverage)
 * Static code analysis result
-    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges)
+    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges) ![Code Climate](https://api.codeclimate.com/v1/badges/a99a88d28ad37a79dbf6/maintainability)
     * [SonarCloud](https://sonarcloud.io/documentation/user-guide/project-page/)
 * Deployment/Package status
     * [Netlify](https://www.netlify.com/blog/2019/01/29/sharing-the-love-with-netlify-deployment-badges/)
