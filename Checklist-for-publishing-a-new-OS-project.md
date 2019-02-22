@@ -88,6 +88,20 @@ Use badges to make it easy to find basic information about the status of the pro
 
 ![Badges](https://i.imgur.com/oLGSEnn.png)
 
+Example:
+* Continuous Integration
+    * [Travis CI](https://docs.travis-ci.com/user/status-images/)
+    * [App Veyor](https://www.appveyor.com/docs/status-badges/)
+* Test coverage
+    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges)
+* Static code analysis result
+    * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges)
+    * [SonarCloud](https://sonarcloud.io/documentation/user-guide/project-page/)
+* Deployment/Package status
+    * [Netlify](https://www.netlify.com/blog/2019/01/29/sharing-the-love-with-netlify-deployment-badges/)
+    * [npm](https://docs.npmjs.com/)
+    * [nuget](https://docs.microsoft.com/en-us/nuget/)
+
 # Google Analytics
 Add [Google Analytics Beacon](https://github.com/Kentico/google-analytics-beacon-net) service to the bottom of README. The format is the following:
 
