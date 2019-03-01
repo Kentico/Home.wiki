@@ -38,8 +38,7 @@ In case you want to get rid of the `AssemblyInfo.cs` completely and the only thi
 </ItemGroup>
 ```
 
-
-## SourceLink & Symbol publishing
+# SourceLink & Symbol publishing
 It's mandatory for Kentico's .NET projects to have [SourceLink](https://github.com/dotnet/sourcelink/) enabled. This is the recommended configuration:
 
 ```xml
@@ -56,10 +55,10 @@ It's mandatory for Kentico's .NET projects to have [SourceLink](https://github.c
 </Project>
 ```
 
-## Documentation generation
+# Documentation generation
 Always use `<GenerateDocumentationFile>true</GenerateDocumentationFile>`. Don't use the `<DocumentationFile>` attribute if not necessary.
 
-## Repository & package metadata
+# Repository & package metadata
 The following attributes are required:
 ```xml
 <PropertyGroup>
