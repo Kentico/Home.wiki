@@ -172,3 +172,5 @@ We recommend that the project for your SDK uses the following naming pattern: `[
 ## OS project requirements
 
 For your SDK to be included within the list Kentico Cloud SDKs, the SDK project has to comply with our checklist for [Publishing an OS project](https://github.com/Kentico/Home/wiki/Checklist-for-publishing-a-new-OS-project).
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki/Guidelines-for-SDK-developers?pixel)
