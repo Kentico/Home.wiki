@@ -102,7 +102,7 @@ Examples:
     * [npm](https://docs.npmjs.com/)
     * [nuget](https://docs.microsoft.com/en-us/nuget/)
 * Chat
-    * [Stack Overflow](https://stackoverflow.com/) [![Stack Overflow](https://img.shields.io/stackexchange/stackoverflow/t/kentico%2dcloud.svg?label=Stack%20Overflow)](https://stackoverflow.com/tags/kentico-cloud)
+    * [Stack Overflow](https://stackoverflow.com/) [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-ASK%20NOW-FE7A16.svg?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/tags/kentico-cloud)
 
 # Google Analytics
 Add [Google Analytics Beacon](https://github.com/Kentico/google-analytics-beacon-net) service to the bottom of README. The format is the following:
