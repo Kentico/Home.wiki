@@ -136,8 +136,8 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 
 # Add collaborating teams
 - _🔒 Required for private repositories too_
-![Collaborators](https://i.imgur.com/7SiKjTD.png)
-In most cases, it'll be the team maintaining the repository.
+![Collaborators](https://i.imgur.com/0qkbWe1.png)
+>In most cases, it'll be `Admin` permission for Developer Community team and `Write` permission for Employees team.
 
 # Releases
 - Create an initial release
