@@ -17,11 +17,11 @@ The `Version` attribute gets propagated to all other version numbers (unless ove
 ## AppVeyor
 In Kentico's .NET projects (such as [delivery-sdk-net](https://github.com/Kentico/delivery-sdk-net), [content-management-sdk-net](https://github.com/Kentico/content-management-sdk-net), or [recommender-sdk-net](https://github.com/Kentico/recommender-sdk-net)) we **don't store a version number anywhere in the source files**.
 
-The version of a release is determined by a [tag version](https://help.github.com/en/articles/creating-releases). In general. We use the following piece of a PowerShell code to create a `Directory.build.props` file:
+The version of a release is determined by a [tag version](https://help.github.com/en/articles/creating-releases). In general, we use the following piece of a PowerShell code to create a `Directory.build.props` file:
 `"<Project><PropertyGroup><Version>$($ENV:APPVEYOR_BUILD_VERSION)</Version></PropertyGroup></Project>" | out-file "Directory.build.props"` to set the version globally during the build time.
 
 ## Directory.build.props
-This file let's you set shared properties for multiple `.csproj` files. It's automatically being picked up by MSBuild during build. It's a good idea to use this file for attributes such as `<RepositoryUrl>`, `<IncludeSymbols>`, `<SymbolPackageFormat>`, or `<GenerateDocumentationFile>` that you typically want to manage in one place for the whole repository.
+This file lets you set shared properties for multiple `.csproj` files. It's automatically being picked up by MSBuild during build. It's a good idea to use this file for attributes such as `<RepositoryUrl>`, `<IncludeSymbols>`, `<SymbolPackageFormat>`, or `<GenerateDocumentationFile>` that you typically want to manage in one place for the whole repository.
 
 If you decide to use this file for version management, make sure you use AppVeyor's [.NET Core `.csproj` file patching](https://www.appveyor.com/docs/build-configuration/#net-core-csproj-files-patching) and add `;**\*.props;` so that AppVeyor can find it.
 
