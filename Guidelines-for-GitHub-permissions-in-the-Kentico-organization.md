@@ -1,7 +1,7 @@
 # Current Team Structure 
 
 - Employees - here go all Kentico employees (write on everything)
-  - Developer Community - here goes developer advocates (admin on everything)
+  - Developer Relations - here go developer advocates (admin on everything)
   - EMS Development (admin on EMS repos)
   - KC Docs (admin on *-docs repos)
   - Training (admin on training-related repos)
