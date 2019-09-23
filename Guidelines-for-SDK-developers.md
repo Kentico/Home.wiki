@@ -1,4 +1,4 @@
-Welcome to the Kentico Cloud guidelines for SDK developers! These guidelines cover all the requirements needed to create SDKs for the [Kentico Cloud Delivery API](https://developer.kenticocloud.com/reference#delivery-api) and should give you a solid starting point for developing SDKs in the framework of your choice.
+Welcome to the Kentico Kontent guidelines for SDK developers! These guidelines cover all the requirements needed to create SDKs for the [Kentico Kontent Delivery API](https://developer.kenticocloud.com/reference#delivery-api) and should give you a solid starting point for developing SDKs in the framework of your choice.
 
 The guidelines cover the following topics:
 
@@ -18,13 +18,13 @@ The SDK must support the following Delivery API endpoints:
 
 Method | Endpoint
 ---------|----------
-GET | Retrieve a list of content items <br/> `https://deliver.kenticocloud.com/{project_id}/items`
-GET | Retrieve a content item <br/> `https://deliver.kenticocloud.com/{project_id}/items/{item_codename}`
-GET | Retrieve a list of content types <br/> `https://deliver.kenticocloud.com/{project_id}/types`
-GET | Retrieve a content type <br/> `https://deliver.kenticocloud.com/{project_id}/types/{type_codename}`
-GET | Retrieve a content type element <br/> `https://deliver.kenticocloud.com/{project_id}/types/{type_codename}/elements/{element_codename}`
-GET | Retrieve a list of taxonomy groups <br/> `https://deliver.kenticocloud.com/{project_id}/taxonomies`
-GET | Retrieve a taxonomy group <br/> `https://deliver.kenticocloud.com/{project_id}/taxonomies/{taxonomy_group_codename}`
+GET | Retrieve a list of content items <br/> `https://deliver.kontent.ai/{project_id}/items`
+GET | Retrieve a content item <br/> `https://deliver.kontent.ai/{project_id}/items/{item_codename}`
+GET | Retrieve a list of content types <br/> `https://deliver.kontent.ai/{project_id}/types`
+GET | Retrieve a content type <br/> `https://deliver.kontent.ai/{project_id}/types/{type_codename}`
+GET | Retrieve a content type element <br/> `https://deliver.kontent.ai/{project_id}/types/{type_codename}/elements/{element_codename}`
+GET | Retrieve a list of taxonomy groups <br/> `https://deliver.kontent.ai/{project_id}/taxonomies`
+GET | Retrieve a taxonomy group <br/> `https://deliver.kontent.ai/{project_id}/taxonomies/{taxonomy_group_codename}`
 
 ### Feature support
 
@@ -64,9 +64,9 @@ The following changes to the Delivery API are **NOT** considered breaking change
 
 You can always rely on the following features:
 
-* Elements in content types are in the same order as in Kentico Cloud UI.
+* Elements in content types are in the same order as in Kentico Kontent UI.
 * Elements in content item variants are in the same order as in content types.
-* Options in Multiple choice elements in content types are in the same order as in Kentico Cloud UI.
+* Options in Multiple choice elements in content types are in the same order as in Kentico Kontent UI.
 * Selected options in Multiple choice elements in content item variants are in the same order as in content types.
 
 Here are a few tips to help you deal with backward-compatible changes in the Delivery API:
@@ -85,7 +85,7 @@ When you query endpoints for retrieving all `/items`, `/types`, or `/taxonomies`
 
 You can find [descriptions and examples of the listing responses](https://developer.kenticocloud.com/reference#listing-response) for content items, content types, and taxonomy groups in our API reference.
 
-For details on the structure of the individual objects returned by the Delivery API (such as content items, content types, and taxonomy groups), see the these pages in the API reference:
+For details on the structure of the individual objects returned by the Delivery API (such as content items, content types, and taxonomy groups), see these pages in the API reference:
 
 * [Content item model](https://developer.kenticocloud.com/reference#content-item-object)
 * [Content type model](https://developer.kenticocloud.com/reference#content-type-object)
@@ -132,17 +132,17 @@ The `message` property in the error message provides a clear specification of wh
 
 ### Analytics
 
-To gauge how much your SDK is used, we strongly recommend that the SDK sends a `X-KC-SDKID` header with each request to the API. The value of the header should be formatted like this `<SDK package origin>;<SDK name>;<SDK version>`, for example, `nuget.org;KenticoCloud.Delivery;9.0.0` for version 9 of the [Delivery .NET SDK](https://github.com/Kentico/delivery-sdk-net).
+To gauge how much your SDK is used, we strongly recommend that the SDK sends a `X-KC-SDKID` header with each request to the API. The value of the header should be formatted like this `<SDK package origin>;<SDK name>;<SDK version>`, for example, `nuget.org;KenticoKontent.Delivery;9.0.0` for version 9 of the [Delivery .NET SDK](https://github.com/Kentico/delivery-sdk-net).
 
 This way we can identify the requests coming from your SDK and later provide you with information about its usage.
 
 ### Requesting latest content
 
-By default, the Delivery API might serve stale content (if cached by the Fastly CDN) for performance reasons. In some cases, such as when [reacting to webhook notifications](https://developer.kenticocloud.com/docs/webhooks), you might want to request the latest content from your Kentico Cloud project.
+By default, the Delivery API might serve stale content (if cached by the Fastly CDN) for performance reasons. In some cases, such as when [reacting to webhook notifications](https://developer.kenticocloud.com/docs/webhooks), you might want to request the latest content from your Kentico Kontent project.
 
 To do this within your SDK, include a `X-KC-Wait-For-Loading-New-Content` header and set it to `true` when sending requests to the API.
 
-Including the header will cause the Delivery API to explicitly fetch new content from the specified Kentico Cloud project.
+Including the header will cause the Delivery API to explicitly fetch new content from the specified Kentico Kontent project.
 
 ## Delivery API limits
 
@@ -160,17 +160,17 @@ Here are some recommendations on naming conventions for the SDK project name, th
 
 ### Namespaces
 
-* Main namespace: Kentico Cloud
+* Main namespace: Kentico Kontent
 * Sub namespace: Name of the API (e.g., Delivery)
 * Namespace separator: as per target platform
 * Letter case: as per target platform
 
 ### Project name (GitHub repo name)
 
-We recommend that the project for your SDK uses the following naming pattern: `[Main namespace] <Sub Namespace> <Platform> [Paradigm] SDK`. For example, for the Delivery .NET SDK, the project name would be _Kentico Cloud Delivery .NET SDK_.
+We recommend that the project for your SDK uses the following naming pattern: `[Main namespace] <Sub Namespace> <Platform> [Paradigm] SDK`. For example, for the Delivery .NET SDK, the project name would be _Kentico Kontent Delivery .NET SDK_.
 
 ## OS project requirements
 
-For your SDK to be included within the list Kentico Cloud SDKs, the SDK project has to comply with our checklist for [Publishing an OS project](https://github.com/Kentico/Home/wiki/Checklist-for-publishing-a-new-OS-project).
+For your SDK to be included within the list Kentico Kontent SDKs, the SDK project has to comply with our checklist for [Publishing an OS project](https://github.com/Kentico/Home/wiki/Checklist-for-publishing-a-new-OS-project).
 
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki/Guidelines-for-SDK-developers?pixel)
