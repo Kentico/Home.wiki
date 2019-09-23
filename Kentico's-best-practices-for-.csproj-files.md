@@ -63,7 +63,7 @@ The following attributes are required:
 ```xml
 <PropertyGroup>
   <Authors>Kentico Software</Authors>
-  <Product>Kentico Cloud</Product>
+  <Product>Kentico Kontent</Product>
   <Copyright>© 2019 Kentico Software. All rights reserved.</Copyright>
   <Description>✏️</Description>
   <PackageLicenseExpression>MIT</PackageLicenseExpression>
