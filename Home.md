@@ -6,6 +6,7 @@ Contents:
 - [Guidelines for GitHub permissions in the Kentico organization](Guidelines-for-GitHub-permissions-in-the-Kentico-organization)
 - [Guidelines for SDK developers](Guidelines-for-SDK-developers)
 - [Kentico's best practices for .csproj files](Kentico's-best-practices-for-.csproj-files)
-
+- [Naming conventions](Naming-conventions)
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki?pixel)
+
 
