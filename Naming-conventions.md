@@ -2,7 +2,7 @@
 
 * Repository name:
   * `kontent-<project-name>` for Kentico Kontent projects under the [Kentico GitHub organization](https://github.com/Kentico/)
-  * `kentic-kontent-<project-name>` for any externally maintained Kentico Kontent projects
+  * `kentico-kontent-<project-name>` for any externally maintained Kentico Kontent projects
   * `ems-<project-name>` for Kentico EMS projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `kentic-ems-<project-name>` for any externally maintained Kentico EMS projects
 * `<project-name>` guidelines:
