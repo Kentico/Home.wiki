@@ -4,7 +4,7 @@
   * `kontent-<project-name>` for Kentico Kontent projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `kentico-kontent-<project-name>` for any externally maintained Kentico Kontent projects
   * `ems-<project-name>` for Kentico EMS projects under the [Kentico GitHub organization](https://github.com/Kentico/)
-  * `kentic-ems-<project-name>` for any externally maintained Kentico EMS projects
+  * `kentico-ems-<project-name>` for any externally maintained Kentico EMS projects
 * `<project-name>` guidelines:
   * Use a broad-to-specific convention to keep similar projects grouped together
     * e.g. kontent-delivery-sdk-js + kontent-delivery-sdk-net
@@ -16,11 +16,14 @@
 
 # Code
 
+We stick to [Microsoft's conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-namespaces) `<Company>.(<Product>|<Technology>)[.<Feature>][.<Subnamespace>]`. Some examples:
+
 * Namespaces:
   * `Kentico.Kontent.*` for Kentico Kontent projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `<YourCompany>.Kentico.Kontent.*` for any externally maintained Kentico Kontent projects 
   * `Kentico.Ems.*` for Kentico EMS projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `<YourCompany>.Kentico.Ems.*` for any externally maintained Kentico EMS projects 
+  * `Kentico.<Technology>*` for non-product related code. Eg. `Kentico.AspNetCore.Http` if the code is related to `Microsoft.AspNetCore.Http`.
 
 # Packages
 
