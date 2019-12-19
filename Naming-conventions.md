@@ -16,9 +16,10 @@
 
 # Code
 
+## Namespaces
+
 We stick to [Microsoft's conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-namespaces) `<Company>.(<Product>|<Technology>)[.<Feature>][.<Subnamespace>]`. Some examples:
 
-* Namespaces:
   * `Kentico.Kontent.*` for Kentico Kontent projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `<YourCompany>.Kentico.Kontent.*` for any externally maintained Kentico Kontent projects 
   * `Kentico.Ems.*` for Kentico EMS projects under the [Kentico GitHub organization](https://github.com/Kentico/)
