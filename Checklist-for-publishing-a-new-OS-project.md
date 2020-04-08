@@ -31,7 +31,7 @@ Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code
 
 # [Community profile](https://help.github.com/articles/about-community-profiles-for-public-repositories/)
 - should be "all green"
-- please note that it's available only for public repos
+- please note that it's available only for public repos and not for forked repos
 ![Green community profile](https://i.imgur.com/DVRjA41.png)
 
 ## Description, website and topics
