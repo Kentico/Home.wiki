@@ -1,5 +1,6 @@
 Before you publish any repository under the Kentico organization on GitHub, please go through this checklist and make sure the repository is up to Kentico's standards.
 
+* [Repository name](#Repository-name)
 * [Dedicate a maintainer](#dedicate-a-maintainer)🔒
 * [Fulfill Community profile](#community-profile)🔒
 * [Set up GitHub features](#github-features)🔒
@@ -11,6 +12,10 @@ Before you publish any repository under the Kentico organization on GitHub, plea
 * [Protect Master Branch](#protect-the-master-branch)
 * [Add collaborating teams](#add-collaborating-teams)🔒
 * [Define release process](#releases)
+
+# Repository name
+
+Set repository name according to the [Naming conventions](../Naming-conventions)
 
 # Dedicate a maintainer
 - _🔒 Required for private repositories too_
