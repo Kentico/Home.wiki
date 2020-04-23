@@ -2,6 +2,7 @@
 
 * Repository name:
   * `kontent-<project-name>` for Kentico Kontent projects under the [Kentico GitHub organization](https://github.com/Kentico/)
+    * If the repository has any requirements for name, at least provide `kontent` somewhere in the repository name (i.e. `sourcebit-source-kontent`)
   * `kentico-kontent-<project-name>` for any externally maintained Kentico Kontent projects
   * `ems-<project-name>` for Kentico EMS projects under the [Kentico GitHub organization](https://github.com/Kentico/)
   * `kentico-ems-<project-name>` for any externally maintained Kentico EMS projects
