@@ -63,10 +63,10 @@ From the README or CONTRIBUTING files, it should be clear:
 - which communication channels should be used to get in touch with the maintainer
 
 ## License
-Use the MIT license. If you want to use a different license, please contact the [community team](mailto:developerscommunity@kentico.com).
+Use the MIT license. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
 
 ## Issue & pull request templates & Code of Conduct
-Use [https://github.com/Kentico/oss-automation](https://github.com/Kentico/oss-automation) to automate creation of the templates.
+Use [https://github.com/Kentico/oss-automation](https://github.com/Kentico/oss-automation) to automate the creation of the templates.
 
 # GitHub features
 - _🔒 Required for private repositories too_
@@ -124,7 +124,7 @@ Example:
 Include at least a basic set of (unit) tests.
 
 # Review
-- Ask your colleagues to do a code review, basic testing and proofreading before you publish any project. The [community team](mailto:developerscommunity@kentico.com) may also help.
+- Ask your colleagues to do a code review, basic testing and proofreading before you publish any project. The [DevRel team](mailto:devrel@kentico.com) may also help.
 
 # Continuous Integration
 - _❔ Optional, but highly recommended._
@@ -142,7 +142,7 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 # Add collaborating teams
 - _🔒 Required for private repositories too_
 ![Collaborators](https://i.imgur.com/0qkbWe1.png)
->In most cases, it'll be `Admin` permission for Developer Community team and `Write` permission for Employees team.
+>In most cases, it'll be `Admin` permission for Developer Relations team and `Write` permission for Employees team.
 
 # Releases
 - Create an initial release
