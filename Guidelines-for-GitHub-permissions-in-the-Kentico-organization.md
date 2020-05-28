@@ -2,7 +2,7 @@
 
 - Employees - here go all Kentico employees (write on everything)
   - Developer Relations - here go developer advocates (admin on everything)
-  - EMS Development (admin on EMS repos)
+  - Xperience Development (admin on Xperience repos)
   - Training (admin on training-related repos)
 - Global Collaborators - here go all outside collaborators (read on everything)
 - Per-stack Maintainers (admin on appropriate technology stack repos)
