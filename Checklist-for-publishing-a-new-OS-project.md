@@ -15,7 +15,7 @@ Before you publish any repository under the Kentico organization on GitHub, plea
 
 # Repository name
 
-Set repository name according to the [Naming conventions](../Naming-conventions).
+Set repository name according to the [Naming conventions](./Naming-conventions).
 
 # Dedicate a maintainer
 - _🔒 Required for private repositories too_
