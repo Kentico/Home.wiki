@@ -6,7 +6,6 @@ Before you publish any repository under the Kentico organization on GitHub, plea
 * [Set up GitHub features](#github-features)🔒
 * [Set Expectations](#expectations)🔒
 * [Add badges](#badges)
-* [Add Google Analytics](#google-analytics)
 * [Add automatic tests](#tests)❔
 * [Set up Continuous Integration](#continuous-integration)❔
 * [Protect Master Branch](#protect-the-master-branch)
@@ -108,15 +107,6 @@ Examples:
     * [nuget](https://docs.microsoft.com/en-us/nuget/)
 * Chat
     * [Stack Overflow](https://stackoverflow.com/) [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-ASK%20NOW-FE7A16.svg?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/tags/kentico-kontent)
-
-# Google Analytics
-Add [Google Analytics Beacon](https://github.com/Kentico/google-analytics-beacon-net) service to the bottom of README. The format is the following:
-
-`![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-[account property ID]/[relative page path]?pixel)`
-
-Example:
-
-`![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-net/wiki/Home?pixel)`
 
 # Tests
 - _❔ Optional, but highly recommended._
