@@ -72,5 +72,3 @@ The following attributes are required:
   <RepositoryUrl>https://github.com/Kentico/✏️.git</RepositoryUrl>
 </PropertyGroup>
 ```
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki/Kentico's-best-practices-for-.csproj-files?pixel)
