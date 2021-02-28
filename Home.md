@@ -9,5 +9,3 @@ Contents:
 - [Naming conventions](Naming-conventions)
 - [Guidelines for Kontent related tools](https://github.com/Kentico/Home/wiki/Guidelines-for-Kontent-related-tools)
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki?pixel)
-
