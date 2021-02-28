@@ -1,11 +1,15 @@
-Welcome to the Kentico Home wiki!
+Welcome to the Kentico Home wiki! You can find some useful guidelines here that might help you get your OS project right.
 
-Contents:
+## General Kentico OS Guidelines
 
 - [Checklist for publishing a new OS project](Checklist-for-publishing-a-new-OS-project)
 - [Guidelines for GitHub permissions in the Kentico organization](Guidelines-for-GitHub-permissions-in-the-Kentico-organization)
-- [Guidelines for SDK developers](Guidelines-for-SDK-developers)
-- [Kentico's best practices for .csproj files](Kentico's-best-practices-for-.csproj-files)
 - [Naming conventions](Naming-conventions)
-- [Guidelines for Kontent related tools](https://github.com/Kentico/Home/wiki/Guidelines-for-Kontent-related-tools)
 
+## Kentico Kontent Guidelines
+- [Guidelines for SDK developers](Guidelines-for-SDK-developers)
+- [Guidelines for Kontent related tools](Guidelines-for-Kontent-related-tools)
+
+## .NET Specific Guidelines
+- [Release & version management of .NET projects](Release-&-version-management-of-.NET-projects)
+- [Kentico's best practices for .csproj files](Kentico's-best-practices-for-.csproj-files)
