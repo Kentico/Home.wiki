@@ -33,13 +33,13 @@ Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code
 - please note that it's available only for public repos and not for forked repos
 ![Green community profile](https://i.imgur.com/DVRjA41.png)
 
-## Description, website and topics
+## Description, website, and topics
 - _🔒 Required for private repositories too_
 
 Fill in basic information about the project to make it easy to find it.
 ![Topics](https://i.imgur.com/4lNqMK6.png)
 
-In case of private repositories, add a "private-repository" tag.
+In the case of private repositories, add a "private-repository" tag.
 
 ## README (Documentation)
 - _🔒 Required for private repositories too_
@@ -115,7 +115,7 @@ Examples:
 Include at least a basic set of (unit) tests.
 
 # Review
-- Ask your colleagues to do a code review, basic testing and proofreading before you publish any project. The [DevRel team](mailto:devrel@kentico.com) may also help.
+- Ask your colleagues to do a code review, basic testing, and proofreading before you publish any project. The [DevRel team](mailto:devrel@kentico.com) may also help.
 
 # Continuous Integration
 - _❔ Optional, but highly recommended._
@@ -125,7 +125,7 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 - Set up a build agent (AppVeyor, Travis, etc.)
   - Make it run tests
   - Fail builds on failed tests
-- Set up [status checks](https://help.github.com/articles/about-required-status-checks/) via web hooks
+- Set up [status checks](https://help.github.com/articles/about-required-status-checks/) via webhooks
 
 # Protect the master branch
 ![Status checks](https://i.imgur.com/pcb3IF7.png)
@@ -133,7 +133,7 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 # Add collaborating teams
 - _🔒 Required for private repositories too_
 ![Collaborators](https://i.imgur.com/0qkbWe1.png)
->In most cases, it'll be `Admin` permission for Developer Relations team and `Write` permission for Employees team.
+>In most cases, it'll be `Admin` permission for the Developer Relations team and `Write` permission for the Employees team.
 
 # Releases
 - Create an initial release
@@ -142,5 +142,4 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 # Want to make the repo even more friendly?
 - Read the [Pre-launch checklist](https://opensource.guide/starting-a-project/#your-pre-launch-checklist).
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/Home/wiki/Checklist-for-publishing-a-new-OS-project?pixel)
 
