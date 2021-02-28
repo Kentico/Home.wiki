@@ -14,11 +14,10 @@ To learn more about the purpose of the various attributes, read:
 
 The `Version` attribute gets propagated to all other version numbers (unless overridden). In case you think you need more granular settings for your project, always contact developerscommunity@kentico.com.
 
-## AppVeyor
+## `Version`
 In Kentico's .NET projects (such as [delivery-sdk-net](https://github.com/Kentico/delivery-sdk-net), [content-management-sdk-net](https://github.com/Kentico/content-management-sdk-net), or [recommender-sdk-net](https://github.com/Kentico/recommender-sdk-net)) we **don't store a version number anywhere in the source files**.
 
-The version of a release is determined by a [tag version](https://help.github.com/en/articles/creating-releases). In general, we use the following piece of a PowerShell code to create a `Directory.build.props` file:
-`"<Project><PropertyGroup><Version>$($ENV:APPVEYOR_BUILD_VERSION)</Version></PropertyGroup></Project>" | out-file "Directory.build.props"` to set the version globally during the build time.
+The version of a release is determined by a [tag version](https://help.github.com/en/articles/creating-releases) and promoted to the NuGet package through the combination of [`dotnet build -p:Version=1.2.3`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-build) and [`dotnet pack -p:PackageVersion=1.2.3`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-pack).
 
 ## Directory.build.props
 This file lets you set shared properties for multiple `.csproj` files. It's automatically being picked up by MSBuild during build. It's a good idea to use this file for attributes such as `<RepositoryUrl>`, `<IncludeSymbols>`, `<SymbolPackageFormat>`, or `<GenerateDocumentationFile>` that you typically want to manage in one place for the whole repository.
