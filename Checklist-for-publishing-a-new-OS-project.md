@@ -94,8 +94,7 @@ Pro tip: generate custom badges via https://shields.io/ ![Custom Badge](https://
 
 Examples:
 * Continuous Integration
-    * [Travis CI](https://docs.travis-ci.com/user/status-images/) ![Travis](https://travis-ci.org/travis-ci/travis-web.svg?branch=master)
-    * [App Veyor](https://www.appveyor.com/docs/status-badges/) ![AppVeyor](https://ci.appveyor.com/api/projects/status/32r7s2skrgm9ubva?svg=true)
+    * [![Build & Test](https://github.com/Kentico/kontent-delivery-sdk-net/actions/workflows/integrate.yml/badge.svg)](https://github.com/Kentico/kontent-delivery-sdk-net/actions/workflows/integrate.yml)
 * Test coverage
     * [Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges) ![Code Climate Coverage](https://api.codeclimate.com/v1/badges/a99a88d28ad37a79dbf6/test_coverage)
 * Static code analysis result
@@ -122,10 +121,10 @@ Include at least a basic set of (unit) tests.
 
 Setting up CI, makes it easy for contributors to know whether their code works as expected.
 
-- Set up a build agent (AppVeyor, Travis, etc.)
+- Set up a build agent - [GitHub Actions](https://docs.github.com/en/actions)
   - Make it run tests
   - Fail builds on failed tests
-- Set up [status checks](https://help.github.com/articles/about-required-status-checks/) via webhooks
+- Set up [status checks](https://docs.github.com/en/github/administering-a-repository/about-protected-branches#require-status-checks-before-merging) via webhooks
 
 # Protect the master branch
 ![Status checks](https://i.imgur.com/pcb3IF7.png)
