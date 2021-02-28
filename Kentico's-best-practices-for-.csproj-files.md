@@ -1,10 +1,10 @@
 # Version management
 
-DOs:
+### DOs:
 - Use exclusively the `.csproj`'s `Version` attribute to manage package, assembly, or any other versions.
 - Use `<GenerateAssemblyInfo>true</GenerateAssemblyInfo>`
 
-DON'Ts:
+### DON'Ts:
 - Don't use `PackageVersion`, `AssemblyVersion`, `AssemblyFileVersion`,`AssemblyInformationalVersion`, `VersionSuffix`, `VersionPrefix` (neither in the `.csproj` nor in the `AssemblyInfo.cs`)
 - Don't use `GenerateAssemblyXYZ` attributes in `.csproj` (e.g. `GenerateAssemblyTitleAttribute`)
 - Don't put any version or package information into `AssemblyInfo.cs`
@@ -12,7 +12,7 @@ DON'Ts:
 To learn more about the purpose of the various attributes, read:
 - https://andrewlock.net/version-vs-versionsuffix-vs-packageversion-what-do-they-all-mean/#fileversion
 
-The `Version` attribute gets propagated to all other version numbers (unless overridden). In case you think you need more granular settings for your project, always contact developerscommunity@kentico.com.
+The `Version` attribute gets propagated to all other version numbers (unless overridden). In case you think you need more granular settings for your project, always contact devrel@kentico.com.
 
 ## `Version`
 In Kentico's .NET projects (such as [delivery-sdk-net](https://github.com/Kentico/delivery-sdk-net), [content-management-sdk-net](https://github.com/Kentico/content-management-sdk-net), or [recommender-sdk-net](https://github.com/Kentico/recommender-sdk-net)) we **don't store a version number anywhere in the source files**.
@@ -20,12 +20,9 @@ In Kentico's .NET projects (such as [delivery-sdk-net](https://github.com/Kentic
 The version of a release is determined by a [tag version](https://help.github.com/en/articles/creating-releases) and promoted to the NuGet package through the combination of [`dotnet build -p:Version=1.2.3`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-build) and [`dotnet pack -p:PackageVersion=1.2.3`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-pack).
 
 ## Directory.build.props
-This file lets you set shared properties for multiple `.csproj` files. It's automatically being picked up by MSBuild during build. It's a good idea to use this file for attributes such as `<RepositoryUrl>`, `<IncludeSymbols>`, `<SymbolPackageFormat>`, or `<GenerateDocumentationFile>` that you typically want to manage in one place for the whole repository.
-
-If you decide to use this file for version management, make sure you use AppVeyor's [.NET Core `.csproj` file patching](https://www.appveyor.com/docs/build-configuration/#net-core-csproj-files-patching) and add `;**\*.props;` so that AppVeyor can find it.
+This file lets you set shared properties for multiple `.csproj` files. It's automatically being picked up by MSBuild during the build. It's a good idea to use this file for attributes such as `<RepositoryUrl>`, `<IncludeSymbols>`, `<SymbolPackageFormat>`, or `<GenerateDocumentationFile>` that you typically want to manage in one place for the whole repository.
 
 ## AssemblyInfo.cs
-In case you'll ever need to manage version numbers in this file, turn on the [AssemblyInfo patching](https://www.appveyor.com/docs/build-configuration/#assemblyinfo-patching) in AppVeyor.
 
 In case you want to get rid of the `AssemblyInfo.cs` completely and the only thing stopping you are the `InternalsVisibleToAttribute`s for tests, then you can [move them to `.csproj` or `.props` file](https://stackoverflow.com/a/49978185/1332034):
 
