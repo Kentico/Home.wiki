@@ -10,12 +10,10 @@ Before you publicly offer any tool, it is recommended to read through the [Konte
 
 ### Analytics
 
-To be able to better measure the adoption of your project, the tool should include the `X-KC-SOURCE` header with each request sent to the Kentico API ([Delivery](https://docs.kontent.ai/reference/delivery-api), [Management](https://docs.kontent.ai/reference/management-api-v2), and [Assets](https://docs.kontent.ai/reference/image-transformation)). The value of the header should be formatted as follows: `<Tool identification>;<Tool version>`. For example, `Acme.KenticoKontent.AwesomeTool;1.0.0` or, for [Kontent Sourcebit source plugin](https://www.npmjs.com/package/@kentico/sourcebit-source-kontent/v/0.1.42), `@kentico/sourcebit-source-kontent;0.1.42`. The version itself is not required, you can use just `Tool identification` like [kentico-kontent-nuxt-module](https://github.com/Domitnator/kentico-kontent-nuxt-module/issues/10). However, we strongly recommend to include the version to be able to track adoption among multiple versions.
+To be able to better measure the adoption of your project, the tool should include the `X-KC-SOURCE` header with each request sent to the Kentico API ([Delivery](https://docs.kontent.ai/reference/delivery-api), [Management](https://docs.kontent.ai/reference/management-api-v2), and [Assets](https://docs.kontent.ai/reference/image-transformation)). The value of the header should be formatted as follows: `<Tool identification>;<Tool version>`. For example, `Acme.KenticoKontent.AwesomeTool;1.0.0` or, for [Kontent Sourcebit source plugin](https://www.npmjs.com/package/@kentico/sourcebit-source-kontent/v/0.1.42), `@kentico/sourcebit-source-kontent;0.1.42`. The version itself is not required, you can use just `Tool identification` like [kentico-kontent-nuxt-module](https://github.com/Domitnator/kentico-kontent-nuxt-module/issues/10). However, we strongly recommend including the version to be able to track adoption among multiple versions.
 
 If you follow this recommendation, we can provide you with aggregated analytic data about your tool's usage later on.
 
 ---
 
 If you have any additional questions or comments, you can contact us directly at devrel@kentico.com.
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/wiki/Guidelines-for-Kontent-related-tools?pixel)
