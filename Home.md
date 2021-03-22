@@ -3,6 +3,7 @@ Welcome to the Kentico Home wiki! You can find some useful guidelines here that 
 ## General Kentico OS Guidelines
 
 - [Checklist for publishing a new OS project](Checklist-for-publishing-a-new-OS-project)
+- [Duties of a Repository Maintainer](Duties-of-a-Repository-Maintainer)
 - [Guidelines for GitHub permissions in the Kentico organization](Guidelines-for-GitHub-permissions-in-the-Kentico-organization)
 - [Naming conventions](Naming-conventions)
 
