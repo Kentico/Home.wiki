@@ -2,8 +2,8 @@
 
 ## The main duties
 The maintainer is responsible for:
-- setting **the right expectations** about the project
-- keeping the repository **in a good shape**
+- [setting **the right expectations** about the project](#setting-expectations)
+- [keeping the repository **in a good shape**](#keeping-the-repository-in-a-good-shape)
 
 Repository ownership doesn't mean that the owner needs to do all the required work, it means that they ensure the work gets done.
 
