@@ -20,11 +20,10 @@ Set repository name according to the [Naming conventions](./Naming-conventions).
 - _🔒 Required for private repositories too_
 
 It's essential to decide who's going to be responsible for the repository. Every repository needs to have an owner (a person or a team) who will actively:
+- set the right expectations about the project
+- keep the repository in a good shape
 
-- respond to issues
-- review, test, and merge pull requests (PR must not be left without a response longer than a day)
-- take care of CI
-- release new versions, etc.
+Read more on [the duties of a maintainer](#Duties-of-a-Repository-Maintainer).
 
 Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file. See an [example](https://github.com/Kentico/KInspector/blob/master/.github/CODEOWNERS).
 
