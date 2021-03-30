@@ -32,6 +32,7 @@ The maintainer must ensure the repository is in a healthy state. This includes:
   - the issue labeled correctly, the descriptions are sufficient for anyone from the community to pick them up and process
 - the repo is well documented (READMEs and Wikis are up to date and correspond with the latest version)
 - adherence to standards and platform idioms (e.g. semantic versioning, using the right code style, targeting the right platform versions, adhering to conventions)
+- making sure obsolete and broken packages are marked as deprecated and unlisted from package repositories (such as NuGet, npm, etc.)
 - adherence to [internal standards checklist](Checklist-for-publishing-a-new-OS-project)
 
 ## Managing the releases and keeping them in sync with product development
