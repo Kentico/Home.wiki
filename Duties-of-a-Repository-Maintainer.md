@@ -27,9 +27,9 @@ If the project is not to be maintained any longer, it's necessary to [archive](h
 ## Keeping the repository in a good shape
 The maintainer must ensure the repository is in a healthy state. This includes:
 - the CI is present, running, and tests are passing
-- there are no stale pull requests - they either get and merged (after a review and testing) or closed
+- there are no stale pull requests - they either get merged (after a review and testing) or closed
 - the backlog of issues is accurate, up-to-date
-  - the issue labeled correctly, the descriptions are sufficient for anyone from the community to pick them up and process
+  - the issue is labeled correctly, the descriptions are sufficient for anyone from the community to pick them up and process
 - the repo is well documented (READMEs and Wikis are up to date and correspond with the latest version)
 - adherence to standards and platform idioms (e.g. semantic versioning, using the right code style, targeting the right platform versions, adhering to conventions)
 - making sure obsolete and broken packages are marked as deprecated and unlisted from package repositories (such as NuGet, npm, etc.)
@@ -37,7 +37,7 @@ The maintainer must ensure the repository is in a healthy state. This includes:
 
 ## Managing the releases and keeping them in sync with product development
 The maintainer is responsible for making sure:
-- the critical issues get planned and addressed within the standard development process (e.g. bring issues to grooming/sprint planning)
+- critical issues get planned and addressed within the standard development process (e.g. bring issues to grooming/sprint planning)
 - any product updates affecting the OS project get reflected (e.g. a new API endpoint should be reflected in SDKs and samples)
 - versions of the OS project are being released regularly to reflect the needs of customers
 
