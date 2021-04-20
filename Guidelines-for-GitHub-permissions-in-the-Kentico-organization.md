@@ -1,17 +1,18 @@
 # Current Team Structure 
 
-- Employees - here go all Kentico employees (write on everything)
-  - Developer Relations - here go developer advocates (admin on everything)
-  - Xperience Development (admin on Xperience repos)
-  - Training (admin on training-related repos)
 - Global Collaborators - here go all outside collaborators (read on everything)
-- Per-stack Maintainers (admin on appropriate technology stack repos)
-  - .NET Maintainers (+ Power User access to AppVeyor)
-  - Java Maintainers
-  - JavaScript Maintainers
-  - PHP Maintainers
-  - Ruby Maintainers
-  - Swift Maintainers
+- Employees - here go all Kentico employees (write on everything)
+- Xperience Division - a placeholder containing Xperience teams *Do not add members right to this team, use teams underneath.*
+    - `<SPECIFIC XPERIENCE TEAMS>`
+- Kontent Division - a placeholder containing Kontent teams. *Do not add members right to this team, use teams underneath.*
+    - `<SPECIFIC KONTET TEAMS>`
+    - Per-stack Maintainers (maintainer on appropriate technology stack repos)
+      - .NET Maintainers
+      - Java Maintainers
+      - JavaScript Maintainers
+      - PHP Maintainers
+      - Ruby Maintainers
+      - Swift Maintainers
 
 # Adding new members
 New members have to be assigned either to:
@@ -19,6 +20,6 @@ New members have to be assigned either to:
 - `Global Collaborators`
 based on whether they work for Kentico or not.
 
-Additionally, they can be assigned to one or more *Maintainers roles.
+Additionally, they can be assigned to one or more division-specific teams.
 
 ⚠️ It's strictly forbidden to add users directly to repos. Only teams (roles) can be assigned to repos. This will allow us to manage [RBAC](https://en.wikipedia.org/wiki/Role-based_access_control).
