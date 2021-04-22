@@ -20,8 +20,9 @@ It's necessary to clearly express what's the **future of the project**. A good i
 #### Obsolete projects
 If the project is not to be maintained any longer, it's necessary to [archive](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/archiving-a-github-repository) it and ideally, add a disclaimer explaining why the repo is archived.
 
-### SLAs
-**The first response** time and any follow-up to a customer's reply should not exceed **2 business days**. If a reply will take longer, it's necessary to update the expectation of the person waiting for the reply.
+### SLA
+**The first response** time and **any follow-up to a customer's reply** should not exceed **5 business days**. If a reply will take longer, it's necessary to update the expectation of the person waiting for the reply.
+
 **The resolution time** depends on an actual issue/PR. Again, keep customer's expectations about the resolution time up to date.
 
 ## Keeping the repository in a good shape
