@@ -1,5 +1,3 @@
-[🚧 DRAFT]
-
 ## The main duties
 The maintainer is responsible for:
 - [setting **the right expectations** about the project](#setting-expectations)
