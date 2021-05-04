@@ -1,6 +1,11 @@
+## What the Action does
+
+Once the release is triggered, dependencies are installed, then the project is built, tested and a new version is released to [Cocoapods](https://cocoapods.org/).
+
 ## Notes
 - It is recommended to run builds for Swift/Apple platforms on a macOS machine - `jobs.<name>.runs-on` property.
 - Target platforms are specified in `strategy.matrix.destination` property.
+- Manual steps for the releasing of the new version - https://github.com/Kentico/kontent-delivery-sdk-swift#releasing-a-new-version-of-the-cocoapod-package
 - Before building, the [Cocoapods package manager](https://cocoapods.org/) is installed, repo (trunk mirror) is updated and dependencies are installed.
 ```bash
 gem install cocoapods
@@ -14,6 +19,8 @@ pod trunk push
 ```
 
 ## Build test and publish to Cocoapods project written in Swift
+- [Running GitHub Action example](https://github.com/Kentico/kontent-delivery-sdk-swift/blob/master/.github/workflows/publish.yml)
+
 ```yaml
 on:
   release:
