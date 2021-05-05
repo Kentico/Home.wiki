@@ -7,7 +7,7 @@ The action runs with the GitHub release. The action installs dependencies, runs 
 - The SDK uses GitHub releases.
 
 ## Build test and publish gem to Rubygems
-[Running GitHub Action example](https://github.com/Kentico/kontent-delivery-sdk-ruby/blob/master/.github/workflows/publish-gem.yml)
+- [GitHub Action example](https://github.com/Kentico/kontent-delivery-sdk-ruby/blob/master/.github/workflows/publish-gem.yml)
 ```yaml
 name: publish-gem
 
