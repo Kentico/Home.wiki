@@ -9,6 +9,9 @@ GitHub Actions are the feature of GitHub that consists of the API and an environ
 ## The anatomy of the Action
 Each action is represented by a `.yml` file located directly in the repository at the `.github/workflows` location. To be able to run it, you need to allow the Actions feature in the repository’s Settings section.
 
+## Secrets
+It's common, the Action needs API keys or secrets to be able to release the version or perform some automation tasks. The practice is to use the [Repository](https://docs.github.com/en/actions/reference/encrypted-secrets) or [Organization secrets](https://github.blog/changelog/2020-05-14-organization-secrets/).
+
 ## YAML Cheatsheet
 If you are not familiar with the `YAML` format, for the purposes of the GitHub Actions, you just need to know that key-value pairs are represented by `key: value`. The quotes for string values are optional. Nesting of objects is done by indentation (typically two spaces), and items of the array are denoted by a dash.
 
