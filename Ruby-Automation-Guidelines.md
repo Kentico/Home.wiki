@@ -1,4 +1,3 @@
-[WIP]
 ## What the Action does
 The action runs with the GitHub release. The action installs dependencies, runs tests, and publishes gem to [Rubygems](https://rubygems.org/gems/kontent-delivery-sdk-ruby).
 
