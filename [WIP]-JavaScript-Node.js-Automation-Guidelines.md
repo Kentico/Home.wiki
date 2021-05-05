@@ -8,6 +8,7 @@ The Action install [npm](http://npmjs.com/) dependencies and run script defined 
 - The action uses [actions/setup-node@v1](https://github.com/actions/setup-node) action for setting Node.js environment.
 
 ## The action runs a command defined in the `package.json` file.
+- [GitHub Action example](https://github.com/Kentico/kontent-delivery-sdk-js/blob/master/.github/workflows/test.yml)
 ```yaml
 name: Test
 on: [pull_request]
