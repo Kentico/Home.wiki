@@ -14,7 +14,7 @@ Welcome to the Kentico Home wiki! You can find some useful guidelines here that 
 - [Guidelines for SDK developers](Guidelines-for-SDK-developers)
 - [Guidelines for Kontent related tools](Guidelines-for-Kontent-related-tools)
 - [Duties of a Repository Maintainer](Duties-of-a-Repository-Maintainer)
-- [WIP section] [General CI and Automation Guidelines](CI-and-Automation-Guidelines)
+- [General CI and Automation Guidelines](CI-and-Automation-Guidelines) - ❗ The section is work in progress ❗ 
     - [Java-Automation-Guidelines](Java-Automation-Guidelines)
     - [JavaScript & Node.js Automation Guidelines](JavaScript-Node.js-Automation-Guidelines)
     - [.NET Automation Guidelines](.NET-Automation-Guidelines)
