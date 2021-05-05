@@ -70,4 +70,4 @@ It’s not possible to cover all capabilities and combinations for each stack he
 
 ## Resources
 * GitHub Actions [documentation](https://docs.github.com/en/actions)
-* An articles about GitHub Actions: [With GitHub Actions, you don’t have to do boring tasks manually ever again](https://hackernoon.com/with-github-actions-you-dont-have-to-do-boring-tasks-manually-ever-again-301p356e)
+* An article about GitHub Actions containing Kontent specific examples: [With GitHub Actions, you don’t have to do boring tasks manually ever again](https://hackernoon.com/with-github-actions-you-dont-have-to-do-boring-tasks-manually-ever-again-301p356e)
