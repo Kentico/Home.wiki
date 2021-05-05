@@ -1,3 +1,4 @@
+[WIP]
 For most Kontent repositories, we recommend adding automation workflows. With some basic automation, we want to perform automatic checks, tests and builds. Moreover, when it makes sense, it's a good practice to automate deploying or publish processes to the respective registry. With this initiative, we aim to reduce human errors and increase productivity. Whenever it's possible, we recommend using [GitHub Actions](https://github.com/features/actions). This page contains general info about GitHub Actions and their usage. Subpages focus on the specific stacks.
 
 ## GitHub Actions
