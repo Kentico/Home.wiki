@@ -3,7 +3,7 @@ The action runs with the GitHub release. The action installs dependencies, runs 
 
 ## Notes
 - It's recommended to use Linux machine for building - `jobs.<name>.runs-on` property.
-- For publishing, the action uses 3rd party [dawidd6/action-publish-gem@v1](https://github.com/dawidd6/action-publish-gem) Action.
+- For publishing, the action uses 3rd party [dawidd6/action-publish-gem@v1](https://github.com/dawidd6/action-publish-gem) action.
 - The SDK uses GitHub releases.
 
 ## Build test and publish gem to Rubygems
