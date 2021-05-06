@@ -4,8 +4,8 @@ In this Action, the package is built and published using [Gradle](https://gradle
 ## Notes
 - It's recommended to use a Linux machine for building - `jobs.<name>.runs-on` property.
 - For setting up Java environment, the action uses [actions/setup-java@v1](https://github.com/actions/setup-java) action.
-- It's essential to rant execute permission for `gradlew` with `chmod +x gradlew`.
-- The release I triggered by the `./gradlew publish` command.
+- It's essential to grant execute permission for `gradlew` with `chmod +x gradlew`.
+- The release is triggered by the `./gradlew publish` command.
 - Secrets, keys, and tokens are stored in .env variables and secret properties.
 
 ## Build, test, and publish Java project to Nexus registry
