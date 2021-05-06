@@ -4,7 +4,7 @@ This action sets up the PHP environment on the Ubuntu machine. It validates and 
 ## Notes
 - It's recommended to use a Linux machine for building - `jobs.<name>.runs-on` property.
 - PHP versions are specified in `strategy.matrix.destination` property.
-- The action uses 3rd party [shivammathur/setup-php@v2](https://github.com/shivammathur/setup-php) Action for setting PHP environment.
+- The action uses 3rd party [shivammathur/setup-php@v2](https://github.com/shivammathur/setup-php) action for setting PHP environment.
 - Package on Packagist will be automatically crawled periodically. You just have to make sure you keep the composer.json file up to date - for more info take a look at the [Packagist documentation](https://packagist.org/).
 - Version of the package on Packagist is automatically fetched from the [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
 
