@@ -2,7 +2,7 @@
 This action sets up the PHP environment on the Ubuntu machine. It validates and caches [Composer](https://getcomposer.org/) packages. In the end, it runs a code coverage tool by [Codecov](https://about.codecov.io/). The package is then available on the [Packagist](https://packagist.org/) repository.
 
 ## Notes
-- It's recommended to use a Linux machine for building - jobs.<name>.runs-on property.
+- It's recommended to use a Linux machine for building - `jobs.<name>.runs-on` property.
 - PHP versions are specified in `strategy.matrix.destination` property.
 - The action uses 3rd party [shivammathur/setup-php@v2](https://github.com/shivammathur/setup-php) Action for setting PHP environment.
 - Package on Packagist will be automatically crawled periodically. You just have to make sure you keep the composer.json file up to date - for more info take a look at the [Packagist documentation](https://packagist.org/).
