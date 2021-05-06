@@ -4,7 +4,7 @@ At this time, the main CI used for building and publishing projects using JavaSc
 The Action install [npm](http://npmjs.com/) dependencies and run script defined in packages.json - it might be building testing or publishing of the artifact.
 
 ## Notes
-- If the project contains browser logic or browser tests,  it might be a good idea to use the Windows environment in jobs.<name>.runs-on property`. The default virtual environments come with a lot of preinstalled [browsers and tools](https://github.com/actions/virtual-environments/releases).
+- If the project contains browser logic or browser tests,  it might be a good idea to use the Windows environment in `jobs.<name>.runs-on property`. The default virtual environments come with a lot of preinstalled [browsers and tools](https://github.com/actions/virtual-environments/releases).
 - The action uses [actions/setup-node@v1](https://github.com/actions/setup-node) action for setting Node.js environment.
 
 ## The action runs a command defined in the `package.json` file.
