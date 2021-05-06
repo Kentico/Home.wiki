@@ -60,7 +60,7 @@ jobs:   # Specifies the section where we describe our jobs.
 ```
 
 ### Real-world examples and syntax
-It’s not possible to cover all capabilities and combinations for each stack here. Nevertheless, in the subpages, you can find some real-world examples—you can choose them for scaffolding your Action quickly for your specific stack and use case. They showcase configuration for various languages, platforms, and publishing to external package repositories. However, before you start with more advanced Actions, you'll need some more commands for these real-world examples.
+It’s not possible to cover all capabilities and combinations for each stack here. Nevertheless, in the subpages, you can find some real-world examples—you can choose them for scaffolding your Action quickly for your specific stack and use case. They showcase configuration for various languages, platforms, and publishing to external package repositories. However, before you start with more advanced Actions, you'll need some more commands.
 * [on.release.types](https://docs.github.com/en/actions/reference/events-that-trigger-workflows#release) - Runs the action when a specific release event occurs.
 * [on.<push|pull_request>.<branches|tags>](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#onpushpull_requestbranchestags) - Runs an action when push or pull request event occurs on a specific branch.
 * [jobs.<job_id>.strategy.matrix](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idstrategymatrix) - Allows to set different job configurations.
