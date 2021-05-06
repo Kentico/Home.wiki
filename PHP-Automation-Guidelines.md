@@ -1,5 +1,5 @@
 ## What the Action does
-This action sets up the PHP environment on the Ubuntu machine. It validates and caches [Composer](https://getcomposer.org/) packages. Composer? In the end, it runs a code coverage tool by [Codecov](https://about.codecov.io/). The package is then available on the [Packagist](https://packagist.org/) repository.
+This action sets up the PHP environment on the Ubuntu machine. It validates and caches [Composer](https://getcomposer.org/) packages. In the end, it runs a code coverage tool by [Codecov](https://about.codecov.io/). The package is then available on the [Packagist](https://packagist.org/) repository.
 
 ## Notes
 - It's recommended to use a Linux machine for building - jobs.<name>.runs-on property.
