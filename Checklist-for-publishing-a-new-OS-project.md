@@ -119,7 +119,7 @@ Include at least a basic set of (unit) tests.
 # Continuous Integration
 - _❔ Optional, but highly recommended._
 
-Setting up CI, makes it easy for contributors to know whether their code works as expected.
+Setting up CI, makes it easy for contributors to know whether their code works as expected. You can find more info about CI practices in the [separate article](https://github.com/Kentico/Home/wiki/CI-and-Automation-Guidelines).
 
 - Set up a build agent - [GitHub Actions](https://docs.github.com/en/actions)
   - Make it run tests
