@@ -127,7 +127,8 @@ Setting up CI, makes it easy for contributors to know whether their code works a
 - Set up [status checks](https://docs.github.com/en/github/administering-a-repository/about-protected-branches#require-status-checks-before-merging) via webhooks
 
 # Protect the master branch
-![Status checks](https://i.imgur.com/pcb3IF7.png)
+You can learn more about branch protection in the [documentation](https://docs.github.com/en/github/administering-a-repository/managing-a-branch-protection-rule#about-branch-protection-rules).
+![Branch protection](https://i.imgur.com/B4LVfUu.png)
 
 # Add collaborating teams
 - _🔒 Required for private repositories too_
