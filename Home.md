@@ -19,7 +19,7 @@ Welcome to the Kentico Home wiki! You can find some useful guidelines here that 
         - [.NET GitHub Actions Guidelines](.NET-GitHub-Actions-Guidelines)
         - [Release & version management of .NET projects](Release-&-version-management-of-.NET-projects)
         - [Kentico's best practices for .csproj files](Kentico's-best-practices-for-.csproj-files)
-    - [JavaScript & Node.js GitHub Actions Guidelines](JavaScript-Node.js-Automation-Guidelines)
+    - [JavaScript & Node.js GitHub Actions Guidelines](JavaScript-Node.js-GitHub-Actions-Guidelines)
     - [Java GitHub Actions Guidelines](Java-GitHub-Actions-Guidelines)
     - [PHP GitHub Actions Guidelines](PHP-GitHub-Actions-Guidelines)
     - [Ruby GitHub Actions Guidelines](Ruby-GitHub-Actions-Guidelines)
