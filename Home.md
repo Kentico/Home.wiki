@@ -14,7 +14,7 @@ Welcome to the Kentico Home wiki! You can find some useful guidelines here that 
 - [Guidelines for SDK developers](Guidelines-for-SDK-developers)
 - [Guidelines for Kontent related tools](Guidelines-for-Kontent-related-tools)
 - [Duties of a Repository Maintainer](Duties-of-a-Repository-Maintainer)
-- [CI, Automation, and Specific Stack Guidelines](CI-and-Automation-Guidelines) - ❗ The section is a work in progress ❗
+- [CI, Automation, and Specific Stack Guidelines](CI-and-Automation-Guidelines)
     - .NET Specific Guidelines
         - [.NET GitHub Actions Guidelines](.NET-GitHub-Actions-Guidelines)
         - [Release & version management of .NET projects](Release-&-version-management-of-.NET-projects)
