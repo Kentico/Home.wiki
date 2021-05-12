@@ -33,30 +33,38 @@ key: value
 * [jobs.<job_id>.runs-on](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idruns-on) - Provides a shell where you can run your commands.
 
 ### Hello World Action
-Let’s write the action that runs the Python script every day. This action will run on Ubuntu, using code from our repository, and will run our main.py script on the environment with Python 3.8. The explanation of each line is described in the respective comment directly in the code.
-
-1. Create `main.py` in the root of your repository with content `print("Hello, World!")`.
-1. In the `.github/workflows` create the `minimal-action.yml` file with the following content.
-
+Let’s write the action that runs the code analysis tool every week. This action will run on Ubuntu, build the project, and will analyze code from our repository. The explanation of each line is described in the respective comment directly in the code. This example comes from the [.NET Delivery SDK repository](https://github.com/Kentico/kontent-delivery-sdk-net/blob/master/.github/workflows/codeql-analysis.yml).
 ```yaml
-name: Hello World From Python   #  Represents the name of the whole action.
+name: "Code scanning - action"   # Represents the name of the whole action.
 on:   # Specifies the section where we describe our build triggers.
-  schedule:   # Specifies the section where we describe the schedule of running the action.
-    - cron:  '* 1 * * *'   # The CRON expression describing when to run the action.
-  workflow_dispatch:   #  Adds the ability to run the action manually by button on the Actions tab.
-jobs:   # Specifies the section where we describe our jobs.
-  hello_world_job:   # Specific job section.
-    name: A greeting job   # The name of the job.
+  push: # The action runs with push.
+  pull_request: # The action runs with a pull request.
+  schedule: # Specifies the section where we describe the schedule of running the action.
+    - cron: '0 18 * * 1' # The CRON expression describing when to run the action.
+jobs: # Specifies the section where we describe our jobs.
+  CodeQL-Build: # Specific job section.
     runs-on: ubuntu-latest   # Describes the environment.
-    steps:   # Specifies the section where we describe the job's steps.
-    - name: Checkout   # The name of the step.
-      uses: actions/checkout@v2   # Using already existing action actions/checkout@v2. This action provides us with access to the code of the repository.
-    - name: Set up Python 3.8   # The name of the step.
-      uses: actions/setup-python@v1   # Using already existing action actions/setup-python@v1. This action sets up a Python environment for us.
-      with:   # Configuration of the python action.
-        python-version: 3.8   # Specific python version.
-    - name: Run the script   # The name of the step.
-      run: python main.py   # Command for running our main.py.
+    steps: # Specifies the section where we describe the job's steps.
+    - name: Checkout repository # The name of the step.
+      uses: actions/checkout@v2 # Using already existing action actions/checkout@v2. This action provides us with access to the code of the repository.
+      with: # Configuration of the action.
+        fetch-depth: 2 # We must fetch at least the immediate parents so that if this is a pull request then we can checkout the head.
+    - run: git checkout HEAD^2   # If this run was triggered by a pull request event, then checkout the head of the pull request instead of the merge commit.
+      if: ${{ github.event_name == 'pull_request' }}   
+    - name: Initialize CodeQL   # Initializes the CodeQL tools for scanning.
+      uses: github/codeql-action/init@v1
+      with:   # Override language selection by uncommenting this and choosing your languages
+        languages: csharp
+    - name: Setup .NET Core
+      uses: actions/setup-dotnet@v1
+      with:
+        dotnet-version: 5.0.x
+    - name: Install dependencies
+      run: dotnet restore   # Command for the shell environment.
+    - name: Build
+      run: dotnet build --configuration Release --no-restore
+    - name: Perform CodeQL Analysis
+      uses: github/codeql-action/analyze@v1
 ```
 
 ### Real-world examples and syntax
