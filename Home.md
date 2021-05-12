@@ -16,13 +16,13 @@ Welcome to the Kentico Home wiki! You can find some useful guidelines here that 
 - [Duties of a Repository Maintainer](Duties-of-a-Repository-Maintainer)
 - [CI, Automation, and Specific Stack Guidelines](CI-and-Automation-Guidelines) - ❗ The section is a work in progress ❗
     - .NET Specific Guidelines
-        - [.NET Automation Guidelines](.NET-Automation-Guidelines)
+        - [.NET GitHub Actions Guidelines](.NET-GitHub-Actions-Guidelines)
         - [Release & version management of .NET projects](Release-&-version-management-of-.NET-projects)
         - [Kentico's best practices for .csproj files](Kentico's-best-practices-for-.csproj-files)
-    - [JavaScript & Node.js Automation Guidelines](JavaScript-Node.js-Automation-Guidelines)
-    - [Java-Automation-Guidelines](Java-Automation-Guidelines)
-    - [PHP-Automation-Guidelines](PHP-Automation-Guidelines)
-    - [Ruby Automation Guidelines](Ruby-Automation-Guidelines)
-    - [Swift Automation Guidelines](Swift-Automation-Guidelines)
+    - [JavaScript & Node.js GitHub Actions Guidelines](JavaScript-Node.js-Automation-Guidelines)
+    - [Java GitHub Actions Guidelines](Java-GitHub-Actions-Guidelines)
+    - [PHP GitHub Actions Guidelines](PHP-GitHub-Actions-Guidelines)
+    - [Ruby GitHub Actions Guidelines](Ruby-GitHub-Actions-Guidelines)
+    - [Swift GitHub Actions Guidelines](Swift-GitHub-Actions-Guidelines)
 
 ---
