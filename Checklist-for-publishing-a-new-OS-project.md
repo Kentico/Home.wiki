@@ -63,6 +63,8 @@ From the README or CONTRIBUTING files, it should be clear:
 ## License
 Use the MIT license and set "Kentico" as the copyright holder. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
 
+Store the license in the "LICENSE.md" file in the root of the repository because it is being linked from "CONTRIBUTING.md" document (template of contributing file is stored in [repo-template](https://github.com/Kentico/repo-template)).
+
 ## Issue & pull request templates & Code of Conduct
 Use [https://github.com/Kentico/oss-automation](https://github.com/Kentico/oss-automation) to automate the creation of the templates.
 
