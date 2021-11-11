@@ -61,7 +61,7 @@ From the README or CONTRIBUTING files, it should be clear:
 - which communication channels should be used to get in touch with the maintainer
 
 ## License
-Use the MIT license. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
+Use the MIT license and set "Kentico" as the copyright holder. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
 
 ## Issue & pull request templates & Code of Conduct
 Use [https://github.com/Kentico/oss-automation](https://github.com/Kentico/oss-automation) to automate the creation of the templates.
