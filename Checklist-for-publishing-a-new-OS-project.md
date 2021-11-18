@@ -38,6 +38,8 @@ Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code
 Fill in basic information about the project to make it easy to find it.
 ![Topics](https://i.imgur.com/4lNqMK6.png)
 
+⚠ Tag the repository based on the division according to [Naming conventions](https://github.com/Kentico/Home/wiki/Naming-conventions#github-repositories).
+
 In the case of private repositories, add a "private-repository" tag.
 
 ## README (Documentation)
