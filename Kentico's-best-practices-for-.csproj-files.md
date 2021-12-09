@@ -68,3 +68,17 @@ The following attributes are required:
   <RepositoryUrl>https://github.com/Kentico/✏️.git</RepositoryUrl>
 </PropertyGroup>
 ```
+
+# Target framework
+
+For all [class libraries](https://docs.microsoft.com/en-us/dotnet/standard/class-libraries) target NET Standard 2.0 and .NET 6.
+
+```xml
+<TargetFrameworks>netstandard2.0;net6.0</TargetFrameworks>
+```
+
+For other types of projects (i.e. test projects, console applications) target .NET 5 and .NET 6.
+
+```xml
+<TargetFrameworks>net5.0;net6.0</TargetFrameworks>
+```
