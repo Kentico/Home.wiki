@@ -18,7 +18,7 @@ Triage means understanding what the issue is about and deciding whether this is 
 
 <We might use labels for triage>
 
-If the issue is clear. It can be resolved as:
+If the issue is comprehensible (triaging maintainer is able to describe the issue). It can be resolved as:
 * Valid
   * Small enough - it is possible to handle the issue in the "maintainers day"
   * Out of "maintenance day" scope
