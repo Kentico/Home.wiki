@@ -14,11 +14,11 @@ Every issue submitted to the repository maintained by DevEx OS maintainers has t
 
 ### Triage
 
-Triage means understanding what the issue is about and deciding whether this is a bug, feature request, or invalid.
+Triage means understanding what the issue is about and deciding whether this is a bug, feature request, or invalid. Until the issue is ready for triage, the maintainer is communicating with the submitter to state that the issue is comprehensible (triaging maintainer is able to describe the issue).
 
 <We might use labels for triage>
 
-If the issue is comprehensible (triaging maintainer is able to describe the issue). It can be resolved as:
+The issue can be resolved as:
 * Valid
   * Small enough - it is possible to handle the issue in the "maintainers day"
   * Out of "maintenance day" scope
