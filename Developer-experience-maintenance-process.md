@@ -24,7 +24,7 @@ If the issue is clear. It can be resolved as:
   * Out of "maintenance day" scope
     * Bug - the bug will be filed in the internal tracking system (Jira) as an "ad-hoc" task. These ones are prioritized on weekly basis.
     * New feature - the feature request will be filed as <DEFINE A WAY TO STORE THE ISSUES> in the internal tracking system (Jira) and prioritized against other product features priorities. <DEFINE HOW TO PRIORITIZE - grooming? PO meeting?>
-* Waiting for traction - the issue will remain open with [comment informing the issue is waiting for traction](https://github.com/Kentico/kontent-management-sdk-net/issues/50#issuecomment-770888281).
+  * Waiting for traction - the issue will remain open with [comment informing the issue is waiting for traction](https://github.com/Kentico/kontent-management-sdk-net/issues/50#issuecomment-770888281).
 * Invalid - the issue was decided not to be implemented.
 
 > Every state decision has to be explained in the comments.
