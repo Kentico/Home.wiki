@@ -14,7 +14,9 @@ Every issue submitted to the repository maintained by DevEx OS maintainers has t
 
 ### Triage
 
-Triage means understanding what the issue is about and deciding whether this is a bug, feature request, or invalid. Until the issue is ready for triage, the maintainer is communicating with the submitter to state that the issue is comprehensible (triaging maintainer is able to describe the issue).
+Triage means understanding what the issue is about and deciding whether this is a bug, feature request, or invalid. 
+
+Before triage, the maintainer is communicating with the submitter to state that the issue is comprehensible (maintainer is able to describe the issue).
 
 <We might use labels for triage>
 
