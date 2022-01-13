@@ -24,8 +24,9 @@ The issue can be resolved as:
 * Valid
   * Small enough - it is possible to handle the issue in the "maintainers day"
   * Out of "maintenance day" scope
-    * Bug - the bug will be filed in the internal tracking system (Jira) as an "ad-hoc" task. These ones are prioritized on weekly basis.
-    * New feature - the feature request will be filed as <DEFINE A WAY TO STORE THE ISSUES> in the internal tracking system (Jira) and prioritized against other product features priorities. <DEFINE HOW TO PRIORITIZE - grooming? PO meeting?>
+    * Bug - the bug will be filed in the internal tracking system (Jira) as an "ad-hoc" task. These ones are prioritized on weekly basis. (<TYPE BUG, SET PRIORITY>)
+    * New feature - the feature request will be filed as an issue in the GitHub, grouped Milestones and prioritized against other product features priorities. <DEFINE HOW TO PRIORITIZE>
+      * New feature in the REST API - the development team handles the implementation/prioritization
   * Waiting for traction - the issue will remain open with [comment informing the issue is waiting for traction](https://github.com/Kentico/kontent-management-sdk-net/issues/50#issuecomment-770888281).
 * Invalid - the issue was decided not to be implemented.
 
