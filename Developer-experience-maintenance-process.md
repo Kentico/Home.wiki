@@ -57,8 +57,8 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
   * [Kontent specific guidelines for .NET repositories](https://github.com/Kentico/Home/wiki#kentico-kontent-guidelines) applies
   * If there are any other repo-specific requirements - they are described in the repo's README.
 *  Automated tests have been added
-  * Ideal state is to have the code fully covered (happy and unhappy path).
   * Sufficient state is that happy path is covered.
+      * Ideal state is to have the code fully covered (happy and unhappy path).
   * We do not test implementation of the REST API itself, it is possible to use Mocked server responses.
   * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
 * Docs have been updated
