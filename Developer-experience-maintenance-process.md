@@ -53,20 +53,20 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 > Based on https://github.com/Kentico/repo-template/blob/master/.github/PULL_REQUEST_TEMPLATE.md
 
 * Code follows coding conventions held in this repo
-  * For .NET repositories the standard Microsoft coding conventions appies](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
-  * [Kontent specific guidelines for .NET repositories](https://github.com/Kentico/Home/wiki#kentico-kontent-guidelines) applies
-  * If there are any other repo-specific requirements - they are described in the repo's README.
+    * For .NET repositories the standard Microsoft coding conventions appies](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+    * [Kontent specific guidelines for .NET repositories](https://github.com/Kentico/Home/wiki#kentico-kontent-guidelines) applies
+    * If there are any other repo-specific requirements - they are described in the repo's README.
 *  Automated tests have been added
-  * Sufficient state is that happy path is covered.
-      * Ideal state is to have the code fully covered (happy and unhappy path).
-  * We do not test implementation of the REST API itself, it is possible to use Mocked server responses.
-  * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
+    * Sufficient state is that happy path is covered.
+        * Ideal state is to have the code fully covered (happy and unhappy path).
+    * We do not test implementation of the REST API itself, it is possible to use Mocked server responses.
+    * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
 * Docs have been updated
-  * If new functionality in REST API is being showcased in API reference - provide code samples
-  * Validate whether there is a need for adjusting README 
+    * If new functionality in REST API is being showcased in API reference - provide code samples
+    * Validate whether there is a need for adjusting README 
 * Temporary settings (e.g. variables used during development and testing) have been reverted to defaults
-  * no sensitive keys have been committed to the codebase
-  * no temporary project ID is being set in the pull request
+    * no sensitive keys have been committed to the codebase
+    * no temporary project ID is being set in the pull request
 
 
 ## Release process
