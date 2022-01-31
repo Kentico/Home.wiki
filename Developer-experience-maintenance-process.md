@@ -75,8 +75,8 @@ The release process consists of two steps:
 
 1. Publishing new version on the package manager (in .NET case it is Nuget)
 1. Ensuring the proper announcement
-  * New feature is described in release changelog
-  * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
-  * If there are any new code samples to be published - create a pull request for [Docs code samples repository](https://github.com/KenticoDocs/kontent-docs-samples)
+    * New feature is described in release changelog
+    * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
+    * If there are any new code samples to be published - create a pull request for [Docs code samples repository](https://github.com/KenticoDocs/kontent-docs-samples)
 
 
