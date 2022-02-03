@@ -22,7 +22,7 @@ The issue can be resolved as:
 * Valid
   * Small enough - it is possible to handle the issue in the "maintainers day"
   * Out of "maintenance day" scope
-    * Bug - the bug will be filed in the internal tracking system (Jira) as a "bug" task. These ones are prioritized on weekly basis. *Just keep in mind bug priority is [affected by the project License](https://github.com/Kentico/repo-template/blob/master/CONTRIBUTING.md#i-found-a-bug-in-a-kenticos-open-source-project) (which is MIT)*.
+    * Bug - the bug will be filed in the internal tracking system (Jira) as a "bug" task. These ones are prioritized on weekly basis. *Just keep in mind bug priority is [affected by the project License](https://github.com/Kentico/repo-template/blob/master/CONTRIBUTING.md#where-to-get-support) (which is MIT)*.
     * New feature - the feature request will be filed as an issue in GitHub, grouped using GitHub Milestones, and prioritized against other product feature priorities.
       * New feature in the REST API - see (New REST API feature)[#new-rest-api-feature]
   * Waiting for traction - the issue will remain open with [comment informing the issue is waiting for traction](https://github.com/Kentico/kontent-management-sdk-net/issues/50#issuecomment-770888281).
