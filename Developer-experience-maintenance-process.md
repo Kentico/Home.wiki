@@ -62,7 +62,8 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
     * We do not test implementation of the REST API itself, it is possible to use Mocked server responses.
     * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
 * Docs have been updated
-    * If new functionality in REST API is being showcased in API reference - provide code samples
+    * If new functionality in REST API is being showcased in API reference
+        * Create a pull request with a code sample (as i.e. [this pull request](https://github.com/KenticoDocs/kontent-docs-samples/pull/42))
     * Validate whether there is a need for adjusting README 
 * Temporary settings (e.g. variables used during development and testing) have been reverted to defaults
     * no sensitive keys have been committed to the codebase
