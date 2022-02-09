@@ -18,7 +18,7 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 
 * Code follows coding conventions held in this repo
     * For .NET repositories the [standard Microsoft coding conventions appies](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
-    * [Kontent specific guidelines for .NET repositories](https://github.com/Kentico/Home/wiki#kentico-kontent-guidelines) applies
+    * [Kontent specific guidelines for repositories](https://github.com/Kentico/Home/wiki#kentico-kontent-guidelines) applies
     * If there are any other repo-specific requirements - they are described in the repo's README.
 *  Automated tests have been added
     * Sufficient state is that happy path is covered.
