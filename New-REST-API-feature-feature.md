@@ -1,6 +1,6 @@
 # New REST API feature
 
-SDK implementation is part of the feature opportunity. The new functionality should be covered by tests and reviewed by the maintainers (ideally primary contact) defined in the CODEOWNERS file in the SDK repo.
+SDK implementation is part of the feature opportunity. The new functionality should be covered by tests and reviewed by the maintainers (ideally primary contact) defined in the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file in the SDK repo.
 
 #### Ideal process of the submission
 
