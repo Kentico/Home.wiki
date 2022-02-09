@@ -9,7 +9,7 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 * Development team decide to implement new opportunity
 * Dev team contact the maintainers of the respective SDKs. In this case .NET and JS SDKs.
     * They introduce the idea to the maintainer to get early feedback and information about SDK implementation.
-* Once the feature is defined and the REST API contract is known (not implemented), the development team submits the GitHub issue based on [feature request template](https://github.com/Kentico/repo-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) describing the new feature and assigns people for implementing it.
+* Once the feature is defined and the REST API contract is known (not implemented), the development team submits the GitHub issue based on [feature request template](https://github.com/Kentico/repo-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) describing the new feature and assigns people for implementing it. For non-primary stacks (Java, PHP, Ruby, and Swift) dev team submits issues to the respective SDK repositories listed in [develop apps overview](https://kontent.ai/learn/tutorials/develop-apps/overview).
 * After the implementation part is done - the maintainer will handle the release process.
 
 ### Implementation checklist
