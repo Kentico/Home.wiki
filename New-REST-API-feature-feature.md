@@ -38,7 +38,7 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 
 The release process consists of two steps:
 
-1. Publishing new version on the package manager (in .NET case it is Nuget)
+1. Publishing new version on the package manager (.NET -> Nuget, node/js -> npm, ...)
 1. Ensuring the proper announcement
     * New feature is described in release changelog
     * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
