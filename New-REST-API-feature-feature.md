@@ -9,8 +9,9 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 * Development team decide to implement new opportunity
 * Dev team contact the maintainers of the respective SDKs. In this case .NET and JS SDKs.
     * They introduce the idea to the maintainer to get early feedback and information about SDK implementation.
-* Once the feature is defined and the REST API contract is known (not implemented), the development team [submits the GitHub issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) based on [feature request template](https://github.com/Kentico/repo-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) describing the new feature and assigns people for implementing it. For non-primary stacks (Java, PHP, Ruby, and Swift) dev team submits issues to the respective SDK repositories listed in [develop apps overview](https://kontent.ai/learn/tutorials/develop-apps/overview).
-* After the implementation part is done - the maintainer will handle the release process.
+* Once the feature is defined and the REST API contract is known (not implemented), the development team [submits the GitHub issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) based on [feature request template](https://github.com/Kentico/repo-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) describing the new feature to the respective SDK repositories listed in [develop apps overview](https://kontent.ai/learn/tutorials/develop-apps/overview). *You can split the functionality into logical parts as separate issues - it is up to maintainer<->dev team agreements.*
+    * For primary stacks (PHP, Java, Ruby, Swift): assigns people for implementing it (i.e. this one for [.NET](https://github.com/Kentico/kontent-management-sdk-net/issues/120) and [JS](https://github.com/Kentico/kontent-management-sdk-js/issues/58)) -> see [Implementation checklist](#implementation-checklist) for scope.
+* After the implementation part is done (implemented and successfully reviewed) - the maintainer will handle the release process.
 
 ### Implementation checklist
 
@@ -26,9 +27,9 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
     * We do not test implementation of the REST API itself, it is possible to use Mocked server responses.
     * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
 * Docs have been updated
-    * If new functionality in REST API is being showcased in API reference
-        * Create a pull request with a code sample (as i.e. [this pull request](https://github.com/KenticoDocs/kontent-docs-samples/pull/42))
-    * Validate whether there is a need for adjusting README 
+    * If new functionality in REST API is being showcased in [API reference](https://kontent.ai/learn/reference)
+        * Create a pull request with a code sample based on the SDK you are implementing and for REST (as i.e. [this pull request for REST](https://github.com/KenticoDocs/kontent-docs-samples/pull/42), [example for Javascript pull request](https://github.com/KenticoDocs/kontent-docs-samples/pull/18))
+    * Validate whether there is a need for adjusting README in respective SDK repositories
 * Temporary settings (e.g. variables used during development and testing) have been reverted to defaults
     * no sensitive keys have been committed to the codebase
     * no temporary project ID is being set in the pull request
@@ -42,4 +43,3 @@ The release process consists of two steps:
 1. Ensuring the proper announcement
     * New feature is described in release changelog
     * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
-    * If there are any new code samples to be published - create a pull request for [Docs code samples repository](https://github.com/KenticoDocs/kontent-docs-samples)
