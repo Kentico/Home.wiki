@@ -37,8 +37,15 @@ The maintainer must ensure the repository is in a healthy state. This includes:
 ## Managing the releases and keeping them in sync with product development
 The maintainer is responsible for making sure:
 - critical issues get planned and addressed within the standard development process (e.g. bring issues to grooming/sprint planning)
-- any product updates affecting the OS project get reflected (e.g. a new API endpoint should be reflected in SDKs and samples)
+- any product updates affecting the OS project get reflected (e.g. a new API endpoint should be reflected in SDKs and samples) - see [New REST API feature](https://github.com/Kentico/Home/wiki/New-REST-API-feature) for more information.
 - versions of the OS project are being released regularly to reflect the needs of customers
+
+The release process consists of two steps:
+
+1. Publishing new version on the package manager (.NET -> Nuget, node/js -> npm, ...)
+1. Ensuring the proper announcement
+    * New feature is described in release changelog
+    * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
 
 ## 💡 Make your life easier
 Many of the tasks can be automated - e.g. [stale pull requests can be closed automatically](https://probot.github.io/apps/stale/), version management to be automated to a large extent, keeping things in sync with other systems like Jira can be automated. Be smart and automate!
