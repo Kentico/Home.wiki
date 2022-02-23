@@ -37,9 +37,6 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
 
 ## Release process
 
-The release process consists of two steps:
+> Release process is being handled by maintainers (ideally primary contact) defined in the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file in the SDK repo.
 
-1. Publishing new version on the package manager (.NET -> Nuget, node/js -> npm, ...)
-1. Ensuring the proper announcement
-    * New feature is described in release changelog
-    * Decide whether to announce new version in [product changelog](https://docs.kontent.ai/changelog/product-changelog)/discord/newsletter
+See [Managing the releases and keeping them in sync with product development](https://github.com/Kentico/Home/wiki/Duties-of-a-Repository-Maintainer#managing-the-releases-and-keeping-them-in-sync-with-product-development) for more information.
