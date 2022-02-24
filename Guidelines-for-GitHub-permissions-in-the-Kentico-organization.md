@@ -20,6 +20,8 @@ New members have to be assigned either to:
 - `Global Collaborators`
 based on whether they work for Kentico or not.
 
+> For all Kentico employees - your GitHub profile should have your real name filled (nickname/handle is up to you) and ideally a real-life profile picture.
+
 Additionally, they can be assigned to one or more division-specific teams.
 
 ⚠️ It's strictly forbidden to add users directly to repos. Only teams (roles) can be assigned to repos. This will allow us to manage [RBAC](https://en.wikipedia.org/wiki/Role-based_access_control).
