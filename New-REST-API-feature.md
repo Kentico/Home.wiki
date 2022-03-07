@@ -30,7 +30,8 @@ Let's image a new entity in Kontent - let's call it a "note". As a part of the o
     * Repositories might contain tests for [Documentation code samples](https://github.com/KenticoDocs/kontent-docs-samples)
 * Docs have been updated
     * If new functionality in REST API is being showcased in [API reference](https://kontent.ai/learn/reference)
-        * Create a pull request with a code sample based on the SDK you are implementing and for REST (as i.e. [this pull request for REST](https://github.com/KenticoDocs/kontent-docs-samples/pull/42), [example for Javascript pull request](https://github.com/KenticoDocs/kontent-docs-samples/pull/18)), or alternatively sync with the Customer Education to handle this separately.
+        * Create a pull request with a code sample based on the SDK you are implementing and for REST (as i.e. [this pull request for REST](https://github.com/KenticoDocs/kontent-docs-samples/pull/42), [example for Javascript pull request](https://github.com/KenticoDocs/kontent-docs-samples/pull/18)), or alternatively sync with the Customer Education to handle this separately. 
+            * **⚠ Mind that the code samples should be published after the feature is released in the SDK.**
     * Validate whether there is a need for adjusting README in respective SDK repositories
 * Temporary settings (e.g. variables used during development and testing) have been reverted to defaults
     * no sensitive keys have been committed to the codebase
