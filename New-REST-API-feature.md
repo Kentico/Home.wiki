@@ -4,12 +4,12 @@ SDK implementation is part of the feature opportunity. The new functionality sho
 
 #### Ideal process of the submission
 
-Let's image a new entity in Kontent - let's call it a "note". As a part of the opportunity, the development team wants to introduce new endpoints connected to this entity to Delivery REST API (to allow fetching user's notes) and adjust one other endpoint connected to the new entity - user entity will have a list of notes' IDs in the response. The ideal workflow would look like this:
+Let's image a new entity in Kontent - let's call it a "note". As a part of the opportunity, the development team wants to introduce new endpoints connected to this entity to the Delivery REST API (to allow fetching user's notes) and adjust one other endpoint connected to the new entity - user entity will have a list of notes' IDs in the response. The ideal workflow would look like this:
 
 > When you want to create a new branch right in the SDK repository, you need write access. In that case, contact anybody from the DevRel team to add according to [Adding new member section](https://github.com/Kentico/Home/wiki/Guidelines-for-GitHub-permissions-in-the-Kentico-organization#adding-new-members).
 
-* Development team decide to implement new opportunity
-* Dev team contact the maintainers of the respective SDKs. In this case .NET and JS SDKs.
+* Development team decides to implement new opportunity
+* Dev team contacts the maintainers of the respective SDKs. In this case .NET and JS SDKs.
     * They introduce the idea to the maintainer to get early feedback and information about SDK implementation.
 * Once the feature is defined and the REST API contract is known (not implemented), the development team [submits the GitHub issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) based on [feature request template](https://github.com/Kentico/repo-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) describing the new feature to the respective SDK repositories listed in [develop apps overview](https://kontent.ai/learn/tutorials/develop-apps/overview) (such as this one for [.NET](https://github.com/Kentico/kontent-management-sdk-net/issues/120) and [JS](https://github.com/Kentico/kontent-management-sdk-js/issues/58)). *You can split the functionality into logical parts as separate issues - it is up to maintainer<->dev team agreement.*
     * For primary stacks - **Javascript and .NET** - assigns issue to dev team members -> see [Implementation checklist](#implementation-checklist) for scope.
