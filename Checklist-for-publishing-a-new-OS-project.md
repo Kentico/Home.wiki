@@ -42,7 +42,7 @@ Fill in basic information about the project to make it easy to find it.
 
 In the case of private repositories, add a "private-repository" tag.
 
-## [README](https://github.com/Kentico/repo-template/blob/master/README.md) (Documentation)
+## README (Documentation)
 - _🔒 Required for private repositories too_
 
 README should contain:
@@ -53,7 +53,9 @@ README should contain:
 
 More complex topics and examples can be covered in separate articles in GitHub Wiki (or an external system such as ReadTheDocs).
 
-## [Contributing](https://github.com/Kentico/repo-template/blob/master/CONTRIBUTING.md)	
+> The template of the README file is stored in [repo-template](https://github.com/Kentico/repo-template).
+
+## Contributing
 From the README or CONTRIBUTING files, it should be clear:
 
 - how to set up the project in order to contribute
@@ -62,13 +64,15 @@ From the README or CONTRIBUTING files, it should be clear:
 - what's the definition of done (use PR templates)
 - which communication channels should be used to get in touch with the maintainer
 
-> The template of contributing file is stored in [repo-template](https://github.com/Kentico/repo-template).
+> The template of CONTRIBUTING file is stored in [repo-template](https://github.com/Kentico/repo-template).
 
-## [License](https://github.com/Kentico/repo-template/blob/master/LICENSE.md)
+## License
 
 Use the MIT license and set "Kentico" as the copyright holder. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
 
 Store the license in the "LICENSE.md" file in the root of the repository because it is being linked from "CONTRIBUTING.md" document.
+
+> The template of the LICENSE file is stored in [repo-template](https://github.com/Kentico/repo-template).
 
 ## Issue & pull request templates & Code of Conduct
 
