@@ -42,7 +42,7 @@ Fill in basic information about the project to make it easy to find it.
 
 In the case of private repositories, add a "private-repository" tag.
 
-## README (Documentation)
+## [README](https://github.com/Kentico/repo-template/blob/master/README.md) (Documentation)
 - _🔒 Required for private repositories too_
 
 README should contain:
@@ -53,7 +53,7 @@ README should contain:
 
 More complex topics and examples can be covered in separate articles in GitHub Wiki (or an external system such as ReadTheDocs).
 
-## Contributing	
+## [Contributing](https://github.com/Kentico/repo-template/blob/master/CONTRIBUTING.md)	
 From the README or CONTRIBUTING files, it should be clear:
 
 - how to set up the project in order to contribute
@@ -64,7 +64,7 @@ From the README or CONTRIBUTING files, it should be clear:
 
 > The template of contributing file is stored in [repo-template](https://github.com/Kentico/repo-template).
 
-## License
+## [License](https://github.com/Kentico/repo-template/blob/master/LICENSE.md)
 
 Use the MIT license and set "Kentico" as the copyright holder. If you want to use a different license, please contact the [DevRel team](mailto:devrel@kentico.com).
 
