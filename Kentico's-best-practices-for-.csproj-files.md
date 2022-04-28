@@ -82,3 +82,5 @@ For other types of projects (i.e. test projects, console applications) target .N
 ```xml
 <TargetFrameworks>net5.0;net6.0</TargetFrameworks>
 ```
+
+:warning: [kontent-aspnetcore](https://github.com/Kentico/kontent-aspnetcore) targets .NET 5 and .NET 6, despite being a class library. Subject to change after .NET 7 adoption.
